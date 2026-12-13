@@ -1,0 +1,36 @@
+{
+  "openapi": "3.0.3",
+  "info": {"title": "课程知识图谱问答", "description": "检索课程讲义的图谱与向量索引，并生成带来源的回答。", "version": "1.0"},
+  "servers": [{"url": "http://host.docker.internal:9621"}],
+  "paths": {
+    "/query": {
+      "post": {
+        "operationId": "queryCourseGraph",
+        "summary": "检索课程知识图谱",
+        "requestBody": {
+          "required": true,
+          "content": {"application/json": {"schema": {
+            "type": "object",
+            "required": ["query"],
+            "properties": {
+              "query": {"type": "string", "description": "用户的课程问题"},
+              "mode": {"type": "string", "enum": ["mix", "naive"], "default": "mix"},
+              "top_k": {"type": "integer", "default": 5},
+              "chunk_top_k": {"type": "integer", "default": 8},
+              "enable_rerank": {"type": "boolean", "default": false},
+              "include_references": {"type": "boolean", "default": true},
+              "include_chunk_content": {"type": "boolean", "default": true},
+              "user_prompt": {"type": "string", "description": "回答与来源约束"}
+            }
+          }}}
+        },
+        "responses": {"200": {"description": "基于讲义的回答与引用", "content": {
+          "application/json": {"schema": {"type": "object", "properties": {
+            "response": {"type": "string"},
+            "references": {"type": "array", "items": {"type": "object"}}
+          }}}
+        }}}
+      }
+    }
+  }
+}

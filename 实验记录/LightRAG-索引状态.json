@@ -1,0 +1,11 @@
+{
+  "pending": 0,
+  "parsing": 0,
+  "analyzing": 0,
+  "processing": 0,
+  "preprocessed": 0,
+  "processed": 5,
+  "failed": 0,
+  "deleting": 0,
+  "all": 5
+}

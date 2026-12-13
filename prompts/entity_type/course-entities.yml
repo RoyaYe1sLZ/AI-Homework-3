@@ -1,0 +1,13 @@
+entity_types_guidance: |
+  Use the types Concept, Model, Algorithm, Task, Metric, and Other.
+  Keep model names and acronyms consistent. When the same item is present,
+  use SOM, BMU, CNN, RNN, LSTM, Word2Vec, GloVe, and FastText as canonical node names.
+  Put expansions or translations in descriptions. Do not create a second node for an alias.
+  Focus on technical terms central to the lecture. Omit page numbers, course navigation,
+  and isolated symbols. Prefer explicit relations such as 属于、解决、组成、用于、对比.
+  Keep each description to one short Chinese sentence. End as soon as the relevant rows are complete.
+entity_extraction_examples:
+  - |
+    entity{tuple_delimiter}<entity_name>{tuple_delimiter}<entity_type>{tuple_delimiter}<entity_description>
+    relation{tuple_delimiter}<source_entity>{tuple_delimiter}<target_entity>{tuple_delimiter}<relationship_keywords>{tuple_delimiter}<relationship_description>
+    {completion_delimiter}

@@ -1,0 +1,263 @@
+app:
+  description: 检索五份人工智能原理讲义的图谱与向量索引。
+  icon: 🧠
+  icon_background: '#FFEAD5'
+  mode: advanced-chat
+  name: 作业4 · LightRAG 图谱问答
+  use_icon_as_answer_icon: false
+dependencies: []
+kind: app
+version: 0.7.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      enabled: false
+      number_limits: 3
+      fileUploadConfig:
+        file_size_limit: 15
+        batch_count_limit: 5
+        audio_file_size_limit: 50
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      allowed_file_types:
+      - image
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+    speech_to_text:
+      enabled: false
+    text_to_speech:
+      voice: ''
+      enabled: false
+      language: ''
+    opening_statement: 可以提问五份人工智能原理课程讲义中的概念与联系。
+    retriever_resource:
+      enabled: false
+    suggested_questions: []
+    sensitive_word_avoidance:
+      enabled: false
+    suggested_questions_after_answer:
+      enabled: false
+  graph:
+    edges:
+    - id: start-retrieve
+      data:
+        isInLoop: false
+        sourceType: start
+        targetType: tool
+        isInIteration: false
+      type: custom
+      source: start
+      target: retrieve
+      zIndex: 0
+      sourceHandle: source
+      targetHandle: target
+    - id: retrieve-format
+      data:
+        isInLoop: false
+        sourceType: tool
+        targetType: code
+        isInIteration: false
+      type: custom
+      source: retrieve
+      target: format
+      zIndex: 0
+      sourceHandle: source
+      targetHandle: target
+    - id: format-answer
+      data:
+        isInLoop: false
+        sourceType: code
+        targetType: answer
+        isInIteration: false
+      type: custom
+      source: format
+      target: answer
+      zIndex: 0
+      sourceHandle: source
+      targetHandle: target
+    - id: retrieve-unavailable
+      data:
+        isInLoop: false
+        sourceType: tool
+        targetType: answer
+        isInIteration: false
+      type: custom
+      source: retrieve
+      target: unavailable
+      zIndex: 0
+      sourceHandle: fail-branch
+      targetHandle: target
+    nodes:
+    - id: start
+      data:
+        desc: ''
+        type: start
+        title: 提问
+        selected: false
+        variables: []
+      type: custom
+      width: 242
+      height: 73
+      zIndex: 0
+      position:
+        x: 0
+        y: 96.99999999999999
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      positionAbsolute:
+        x: 0
+        y: 96.99999999999999
+    - id: retrieve
+      data:
+        desc: ''
+        type: tool
+        title: 调用 LightRAG
+        selected: false
+        tool_name: queryCourseGraph
+        tool_label: LightRAG 图谱问答
+        provider_id: 603e6a16-bbc6-436b-9258-fba356a2e349
+        provider_name: CourseLightRAG
+        provider_type: api
+        error_strategy: fail-branch
+        tool_parameters:
+          mode:
+            type: constant
+            value: mix
+          query:
+            type: mixed
+            value: '{{#sys.query#}}'
+          top_k:
+            type: constant
+            value: 5
+          chunk_top_k:
+            type: constant
+            value: 8
+          user_prompt:
+            type: constant
+            value: 用简体中文简洁回答。仅以检索到的课程讲义为依据，标明对应讲义和证据。如果证据无法回答问题，回答‘知识库资料未提供’，不要将无关日期或事实当作答案。
+          enable_rerank:
+            type: constant
+            value: false
+          include_references:
+            type: constant
+            value: true
+          include_chunk_content:
+            type: constant
+            value: false
+        tool_node_version: '2'
+        tool_configurations: {}
+      type: custom
+      width: 242
+      height: 88
+      zIndex: 0
+      position:
+        x: 342
+        y: 89.49999999999999
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      positionAbsolute:
+        x: 342
+        y: 89.49999999999999
+    - id: format
+      data:
+        code: "def main(data):\n    import json\n    if isinstance(data, str):\n \
+          \       data = json.loads(data)\n    result = data[0] if isinstance(data,\
+          \ list) and data else data\n    answer = result.get('response', '') if isinstance(result,\
+          \ dict) else ''\n    if not answer or '[no-context]' in answer or answer.lstrip().startswith('知识库资料未提供'):\n\
+          \        return {'answer': '知识库资料未提供。'}\n    references = result.get('references',\
+          \ []) or []\n    names = list(dict.fromkeys(ref.get('file_path', '').split('/')[-1]\
+          \ for ref in references))\n    names = [name for name in names if name]\n\
+          \    if names:\n        answer += '\\n\\n**检索来源**\\n' + '\\n'.join('- '\
+          \ + name for name in names)\n    return {'answer': answer}\n"
+        desc: ''
+        type: code
+        title: 整理回答和来源
+        outputs:
+          answer:
+            type: string
+            children: null
+        selected: false
+        variables:
+        - variable: data
+          value_selector:
+          - retrieve
+          - json
+        code_language: python3
+      type: custom
+      width: 242
+      height: 52
+      zIndex: 0
+      position:
+        x: 704
+        y: 25.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      positionAbsolute:
+        x: 704
+        y: 25.5
+    - id: answer
+      data:
+        desc: ''
+        type: answer
+        title: 展示回答
+        answer: '{{#format.answer#}}'
+        selected: false
+        variables: []
+      type: custom
+      width: 242
+      height: 103
+      zIndex: 0
+      position:
+        x: 1046
+        y: 0
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      positionAbsolute:
+        x: 1046
+        y: 0
+    - id: unavailable
+      data:
+        desc: ''
+        type: answer
+        title: 服务暂不可用
+        answer: LightRAG 调用失败。请提交完整的课程问题，或稍后重试。
+        selected: false
+        variables: []
+      type: custom
+      width: 242
+      height: 116
+      zIndex: 0
+      position:
+        x: 704
+        y: 157.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      positionAbsolute:
+        x: 704
+        y: 157.5
+    viewport:
+      x: -419.8999999999999
+      y: 332.45
+      zoom: 0.7

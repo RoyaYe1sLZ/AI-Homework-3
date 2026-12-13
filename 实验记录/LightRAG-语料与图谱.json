@@ -1,0 +1,250 @@
+{
+  "documents": [
+    {
+      "file_path": "第一章导言.md",
+      "status": "processed",
+      "chunks_count": 14,
+      "metadata": {
+        "process_options": "F",
+        "source_file": "第一章导言.md",
+        "parse_start_time": 1797162114,
+        "parse_stage_skipped": true,
+        "parse_format": "raw",
+        "parse_engine": "legacy",
+        "analyzing_start_time": 1797162114,
+        "analyzing_stage_skipped": true,
+        "kg_write_state": "graph_mutation_started",
+        "process_start_time": 1797163280,
+        "process_end_time": 1797164331,
+        "chunk_method": "fixed_token",
+        "chunk_opts": "size=1450, split_only=False, overlap=100",
+        "llm_truncation": {
+          "events": 10,
+          "affected": 10,
+          "stages": {
+            "initial": 10
+          },
+          "samples": [
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-002",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-003",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-007",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-008",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-009",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-011",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "doc-c650c239b2a47418fcf1692c4a10f792-chunk-013"
+          ]
+        }
+      }
+    },
+    {
+      "file_path": "第15文本表示方法.md",
+      "status": "processed",
+      "chunks_count": 7,
+      "metadata": {
+        "process_options": "F",
+        "source_file": "第15文本表示方法.md",
+        "parse_start_time": 1797162114,
+        "parse_stage_skipped": true,
+        "parse_format": "raw",
+        "parse_engine": "legacy",
+        "analyzing_start_time": 1797162114,
+        "analyzing_stage_skipped": true,
+        "kg_write_state": "graph_mutation_started",
+        "process_start_time": 1797162893,
+        "process_end_time": 1797163620,
+        "chunk_method": "fixed_token",
+        "chunk_opts": "size=1450, split_only=False, overlap=100",
+        "llm_truncation": {
+          "events": 3,
+          "affected": 3,
+          "stages": {
+            "initial": 3
+          },
+          "samples": [
+            "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000",
+            "doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "doc-597f3305823ade12139ecde6f17a1ca4-chunk-004"
+          ]
+        }
+      }
+    },
+    {
+      "file_path": "第13章卷积神经网络.md",
+      "status": "processed",
+      "chunks_count": 11,
+      "metadata": {
+        "process_options": "F",
+        "source_file": "第13章卷积神经网络.md",
+        "parse_start_time": 1797162114,
+        "parse_stage_skipped": true,
+        "parse_format": "raw",
+        "parse_engine": "legacy",
+        "analyzing_start_time": 1797162114,
+        "analyzing_stage_skipped": true,
+        "kg_write_state": "graph_mutation_started",
+        "process_start_time": 1797162118,
+        "process_end_time": 1797163426,
+        "chunk_method": "fixed_token",
+        "chunk_opts": "size=1450, split_only=False, overlap=100",
+        "llm_truncation": {
+          "events": 7,
+          "affected": 7,
+          "stages": {
+            "initial": 7
+          },
+          "samples": [
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-000",
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-001",
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-003",
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-004",
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-005",
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "doc-312bb8a66da4feda136ee4fef86278bb-chunk-008"
+          ]
+        }
+      }
+    },
+    {
+      "file_path": "第12章无监督学习.md",
+      "status": "processed",
+      "chunks_count": 11,
+      "metadata": {
+        "process_options": "F",
+        "source_file": "第12章无监督学习.md",
+        "parse_start_time": 1797162114,
+        "parse_stage_skipped": true,
+        "parse_format": "raw",
+        "parse_engine": "legacy",
+        "analyzing_start_time": 1797162114,
+        "analyzing_stage_skipped": true,
+        "kg_write_state": "graph_mutation_started",
+        "process_start_time": 1797162118,
+        "process_end_time": 1797163280,
+        "chunk_method": "fixed_token",
+        "chunk_opts": "size=1450, split_only=False, overlap=100",
+        "llm_truncation": {
+          "events": 5,
+          "affected": 5,
+          "stages": {
+            "initial": 5
+          },
+          "samples": [
+            "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-001",
+            "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-002",
+            "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-003",
+            "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-005",
+            "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-010"
+          ]
+        }
+      }
+    },
+    {
+      "file_path": "第14章循环神经网络.md",
+      "status": "processed",
+      "chunks_count": 7,
+      "metadata": {
+        "process_options": "F",
+        "source_file": "第14章循环神经网络.md",
+        "parse_start_time": 1797162114,
+        "parse_stage_skipped": true,
+        "parse_format": "raw",
+        "parse_engine": "legacy",
+        "analyzing_start_time": 1797162114,
+        "analyzing_stage_skipped": true,
+        "kg_write_state": "graph_mutation_started",
+        "process_start_time": 1797162114,
+        "process_end_time": 1797162893,
+        "chunk_method": "fixed_token",
+        "chunk_opts": "size=1450, split_only=False, overlap=100",
+        "llm_truncation": {
+          "events": 3,
+          "affected": 3,
+          "stages": {
+            "initial": 3
+          },
+          "samples": [
+            "doc-2cf64b2b016436d05d42590b4c954459-chunk-001",
+            "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "doc-2cf64b2b016436d05d42590b4c954459-chunk-006"
+          ]
+        }
+      }
+    }
+  ],
+  "vectors": {
+    "chunks": {
+      "embedding_dimension": 1024,
+      "count": 50
+    },
+    "entities": {
+      "embedding_dimension": 1024,
+      "count": 570
+    },
+    "relationships": {
+      "embedding_dimension": 1024,
+      "count": 432
+    }
+  },
+  "summary": {
+    "processed": 5,
+    "pages": 94,
+    "chunks": 50
+  },
+  "models": {
+    "embedding": "bge-m3",
+    "llm": "qwen2.5:7b"
+  },
+  "graph_before": {
+    "nodes": 573,
+    "edges": 433
+  },
+  "graph_after": {
+    "nodes": 570,
+    "edges": 432
+  },
+  "graph_edits": [
+    {
+      "action": "merge",
+      "entities_to_change": [
+        "长短期记忆网络"
+      ],
+      "entity_to_change_into": "LSTM",
+      "status": "success"
+    },
+    {
+      "action": "merge",
+      "entities_to_change": [
+        "自组织特征映射神经网络",
+        "自组织特征映射网络"
+      ],
+      "entity_to_change_into": "SOM",
+      "status": "success"
+    },
+    {
+      "action": "merge",
+      "entities_to_change": [
+        "最匹配单元"
+      ],
+      "entity_to_change_into": "BMU",
+      "status": "success"
+    },
+    {
+      "action": "create_relation",
+      "source_entity": "LSTM",
+      "target_entity": "遗忘门",
+      "relation_data": {
+        "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+        "keywords": "包含,门控记忆",
+        "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+        "file_path": "第14章循环神经网络.md",
+        "weight": 1
+      },
+      "source_pdf_page": 8,
+      "status": "success"
+    }
+  ],
+  "api_version": "1.5.8"
+}

@@ -1,0 +1,2325 @@
+[
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "mix",
+      "top_k": 8,
+      "chunk_top_k": 5,
+      "enable_rerank": false
+    },
+    "counts": {
+      "entities": 19,
+      "relationships": 11,
+      "chunks": 1
+    },
+    "references": [
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 2.14,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "归一化",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第一步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Jürgen Schmidhuber",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>Jürgen Schmidhuber是长短期记忆网络的提出者。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Figure 15.9",
+            "entity_type": "concept",
+            "description": "语句经过词元分解再映射到词汇表索引。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-005",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "LSTM",
+            "entity_type": "model",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>LSTM为后来的Attention机制和Transformer架构的诞生构建了重要阶梯。<SEP>LSTM作为序列编码器,用于ELMo的词嵌入表示学习。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004<SEP>doc-2cf64b2b016436d05d42590b4c954459-chunk-004<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md<SEP>第15文本表示方法.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "形成",
+            "entity_type": "UNKNOWN",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Long Short-Term Memory",
+            "entity_type": "model",
+            "description": "长短期记忆网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "101",
+            "entity_type": "other",
+            "description": "词元“I”对应的ID。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "RNN",
+            "entity_type": "model",
+            "description": "循环神经网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "A*",
+            "entity_type": "algorithm",
+            "description": "启发式搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "遗忘门",
+            "entity_type": "algorithm",
+            "description": "如图14.8(b)所示,LSTM围绕单元状态主通道,引入了输入门、遗忘门、输出门等精巧设计。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "I",
+            "entity_type": "other",
+            "description": "词元“I”。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "Sepp Hochreiter",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "博弈论与经济行为",
+            "entity_type": "algorithm",
+            "description": "1944年出版,研究有限资源环境下如何进行最优决策,包括参与者、策略、收益、均衡等概念。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "ResNet",
+            "entity_type": "model",
+            "description": "ResNet是卷积神经网络的一种,由Kaiming He等人提出,用残差连接突破深度训练瓶颈并在视觉任务上全面超越传统方法。<SEP>由微软亚洲研究院何恺明、张祥雨、任少卿、孙剑提出,在ILSVRC 2015中以top-5错误率3.57%获得图像分类冠军,并在ImageNet检测、定位以及COCO检测、分割等多个赛道均获得第一名。<SEP>ResNet成为不可或缺的组件。<SEP>ResNet是基于深度卷积网络的计算机视觉模型，由何恺明等人开发。<SEP>残差连接确保网络具有足够的深度。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-000<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-006<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-007<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "file_path": "第13章卷积神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "寻找获胜神经元",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第二步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "训练",
+            "entity_type": "task",
+            "description": "解决了当时显存和算力瓶颈。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "entity_name": "NNLM",
+            "entity_type": "model",
+            "description": "NNLM是一种稠密嵌入表示方法。<SEP>NNLM是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "Word2Vec",
+            "entity_type": "model",
+            "description": "Word2Vec是一种稠密嵌入表示方法。<SEP>Word2Vec是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。<SEP>Word2Vec是一种通过神经网络学习单词低维稠密向量表示的模型，使得上下文相近的词在向量空间中彼此靠近。<SEP>Word2Vec是基于神经网络学习的词向量表示方法，由Mikolov等人提出。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第15文本表示方法.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "VGGNet",
+            "entity_type": "model",
+            "description": "由牛津大学视觉几何组提出,在ILSVRC 2014分类任务中获得第二名,定位任务第一名。其设计原则非常简单:全部使用3×3卷积核,统一使用2×2最大池化,步长为2。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "A*",
+            "tgt_id": "搜索",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "LSTM",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于,提出",
+            "weight": 2.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "4-2-4编码器结构",
+            "tgt_id": "形成",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "keywords": "隐藏编码",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "Long Short-Term Memory",
+            "tgt_id": "RNN",
+            "description": "梯度消失",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "GANs",
+            "tgt_id": "博弈论与经济行为",
+            "description": "这一理论影响了生成对抗网络(GANs)。",
+            "keywords": "影响",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "遗忘门",
+            "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+            "keywords": "包含,门控记忆",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797164373
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "ResNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "提出",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "NNLM",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec和NNLM都是用稠密词向量来解决N-gram的问题。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "VGGNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "RNN",
+            "长句",
+            "困难",
+            "LSTM",
+            "遗忘门"
+          ],
+          "low_level": [
+            "第一章导言",
+            "第14章"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 19,
+          "total_relations_found": 11,
+          "entities_after_truncation": 19,
+          "relations_after_truncation": 11,
+          "merged_chunks_count": 19,
+          "final_chunks_count": 1
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "mix",
+      "top_k": 8,
+      "chunk_top_k": 5,
+      "enable_rerank": false,
+      "max_entity_tokens": 1200,
+      "max_relation_tokens": 1300
+    },
+    "counts": {
+      "entities": 18,
+      "relationships": 11,
+      "chunks": 1
+    },
+    "references": [
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 1.95,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "归一化",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第一步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Jürgen Schmidhuber",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>Jürgen Schmidhuber是长短期记忆网络的提出者。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Figure 15.9",
+            "entity_type": "concept",
+            "description": "语句经过词元分解再映射到词汇表索引。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-005",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "LSTM",
+            "entity_type": "model",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>LSTM为后来的Attention机制和Transformer架构的诞生构建了重要阶梯。<SEP>LSTM作为序列编码器,用于ELMo的词嵌入表示学习。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004<SEP>doc-2cf64b2b016436d05d42590b4c954459-chunk-004<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md<SEP>第15文本表示方法.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "形成",
+            "entity_type": "UNKNOWN",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Long Short-Term Memory",
+            "entity_type": "model",
+            "description": "长短期记忆网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "101",
+            "entity_type": "other",
+            "description": "词元“I”对应的ID。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "RNN",
+            "entity_type": "model",
+            "description": "循环神经网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "A*",
+            "entity_type": "algorithm",
+            "description": "启发式搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "遗忘门",
+            "entity_type": "algorithm",
+            "description": "如图14.8(b)所示,LSTM围绕单元状态主通道,引入了输入门、遗忘门、输出门等精巧设计。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "I",
+            "entity_type": "other",
+            "description": "词元“I”。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "Sepp Hochreiter",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "博弈论与经济行为",
+            "entity_type": "algorithm",
+            "description": "1944年出版,研究有限资源环境下如何进行最优决策,包括参与者、策略、收益、均衡等概念。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "ResNet",
+            "entity_type": "model",
+            "description": "ResNet是卷积神经网络的一种,由Kaiming He等人提出,用残差连接突破深度训练瓶颈并在视觉任务上全面超越传统方法。<SEP>由微软亚洲研究院何恺明、张祥雨、任少卿、孙剑提出,在ILSVRC 2015中以top-5错误率3.57%获得图像分类冠军,并在ImageNet检测、定位以及COCO检测、分割等多个赛道均获得第一名。<SEP>ResNet成为不可或缺的组件。<SEP>ResNet是基于深度卷积网络的计算机视觉模型，由何恺明等人开发。<SEP>残差连接确保网络具有足够的深度。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-000<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-006<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-007<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "file_path": "第13章卷积神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "寻找获胜神经元",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第二步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "训练",
+            "entity_type": "task",
+            "description": "解决了当时显存和算力瓶颈。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "entity_name": "NNLM",
+            "entity_type": "model",
+            "description": "NNLM是一种稠密嵌入表示方法。<SEP>NNLM是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "Word2Vec",
+            "entity_type": "model",
+            "description": "Word2Vec是一种稠密嵌入表示方法。<SEP>Word2Vec是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。<SEP>Word2Vec是一种通过神经网络学习单词低维稠密向量表示的模型，使得上下文相近的词在向量空间中彼此靠近。<SEP>Word2Vec是基于神经网络学习的词向量表示方法，由Mikolov等人提出。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第15文本表示方法.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "A*",
+            "tgt_id": "搜索",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "LSTM",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于,提出",
+            "weight": 2.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "4-2-4编码器结构",
+            "tgt_id": "形成",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "keywords": "隐藏编码",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "Long Short-Term Memory",
+            "tgt_id": "RNN",
+            "description": "梯度消失",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "GANs",
+            "tgt_id": "博弈论与经济行为",
+            "description": "这一理论影响了生成对抗网络(GANs)。",
+            "keywords": "影响",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "遗忘门",
+            "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+            "keywords": "包含,门控记忆",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797164373
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "ResNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "提出",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "NNLM",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec和NNLM都是用稠密词向量来解决N-gram的问题。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "VGGNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "RNN",
+            "长句",
+            "困难",
+            "LSTM",
+            "遗忘门"
+          ],
+          "low_level": [
+            "第一章导言",
+            "第14章"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 19,
+          "total_relations_found": 11,
+          "entities_after_truncation": 18,
+          "relations_after_truncation": 11,
+          "merged_chunks_count": 19,
+          "final_chunks_count": 1
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "mix",
+      "top_k": 8,
+      "chunk_top_k": 5,
+      "enable_rerank": false,
+      "max_entity_tokens": 1000,
+      "max_relation_tokens": 950,
+      "max_total_tokens": 5500
+    },
+    "counts": {
+      "entities": 17,
+      "relationships": 11,
+      "chunks": 1
+    },
+    "references": [
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 2.0,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "归一化",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第一步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Jürgen Schmidhuber",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>Jürgen Schmidhuber是长短期记忆网络的提出者。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Figure 15.9",
+            "entity_type": "concept",
+            "description": "语句经过词元分解再映射到词汇表索引。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-005",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "LSTM",
+            "entity_type": "model",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>LSTM为后来的Attention机制和Transformer架构的诞生构建了重要阶梯。<SEP>LSTM作为序列编码器,用于ELMo的词嵌入表示学习。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004<SEP>doc-2cf64b2b016436d05d42590b4c954459-chunk-004<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md<SEP>第15文本表示方法.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "形成",
+            "entity_type": "UNKNOWN",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Long Short-Term Memory",
+            "entity_type": "model",
+            "description": "长短期记忆网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "101",
+            "entity_type": "other",
+            "description": "词元“I”对应的ID。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "RNN",
+            "entity_type": "model",
+            "description": "循环神经网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "A*",
+            "entity_type": "algorithm",
+            "description": "启发式搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "遗忘门",
+            "entity_type": "algorithm",
+            "description": "如图14.8(b)所示,LSTM围绕单元状态主通道,引入了输入门、遗忘门、输出门等精巧设计。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "I",
+            "entity_type": "other",
+            "description": "词元“I”。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "Sepp Hochreiter",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "博弈论与经济行为",
+            "entity_type": "algorithm",
+            "description": "1944年出版,研究有限资源环境下如何进行最优决策,包括参与者、策略、收益、均衡等概念。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "ResNet",
+            "entity_type": "model",
+            "description": "ResNet是卷积神经网络的一种,由Kaiming He等人提出,用残差连接突破深度训练瓶颈并在视觉任务上全面超越传统方法。<SEP>由微软亚洲研究院何恺明、张祥雨、任少卿、孙剑提出,在ILSVRC 2015中以top-5错误率3.57%获得图像分类冠军,并在ImageNet检测、定位以及COCO检测、分割等多个赛道均获得第一名。<SEP>ResNet成为不可或缺的组件。<SEP>ResNet是基于深度卷积网络的计算机视觉模型，由何恺明等人开发。<SEP>残差连接确保网络具有足够的深度。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-000<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-006<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-007<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "file_path": "第13章卷积神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "寻找获胜神经元",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第二步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "训练",
+            "entity_type": "task",
+            "description": "解决了当时显存和算力瓶颈。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "entity_name": "NNLM",
+            "entity_type": "model",
+            "description": "NNLM是一种稠密嵌入表示方法。<SEP>NNLM是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "A*",
+            "tgt_id": "搜索",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "LSTM",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于,提出",
+            "weight": 2.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "4-2-4编码器结构",
+            "tgt_id": "形成",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "keywords": "隐藏编码",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "Long Short-Term Memory",
+            "tgt_id": "RNN",
+            "description": "梯度消失",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "GANs",
+            "tgt_id": "博弈论与经济行为",
+            "description": "这一理论影响了生成对抗网络(GANs)。",
+            "keywords": "影响",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "遗忘门",
+            "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+            "keywords": "包含,门控记忆",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797164373
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "ResNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "提出",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "NNLM",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec和NNLM都是用稠密词向量来解决N-gram的问题。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "VGGNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "RNN",
+            "长句",
+            "困难",
+            "LSTM",
+            "遗忘门"
+          ],
+          "low_level": [
+            "第一章导言",
+            "第14章"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 19,
+          "total_relations_found": 11,
+          "entities_after_truncation": 17,
+          "relations_after_truncation": 11,
+          "merged_chunks_count": 17,
+          "final_chunks_count": 1
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "mix",
+      "top_k": 12,
+      "chunk_top_k": 5,
+      "enable_rerank": false,
+      "max_entity_tokens": 1000,
+      "max_relation_tokens": 950,
+      "max_total_tokens": 5500
+    },
+    "counts": {
+      "entities": 17,
+      "relationships": 17,
+      "chunks": 1
+    },
+    "references": [
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 1.98,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "归一化",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第一步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Jürgen Schmidhuber",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>Jürgen Schmidhuber是长短期记忆网络的提出者。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Figure 15.9",
+            "entity_type": "concept",
+            "description": "语句经过词元分解再映射到词汇表索引。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-005",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "LSTM",
+            "entity_type": "model",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>LSTM为后来的Attention机制和Transformer架构的诞生构建了重要阶梯。<SEP>LSTM作为序列编码器,用于ELMo的词嵌入表示学习。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004<SEP>doc-2cf64b2b016436d05d42590b4c954459-chunk-004<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md<SEP>第15文本表示方法.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "形成",
+            "entity_type": "UNKNOWN",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Long Short-Term Memory",
+            "entity_type": "model",
+            "description": "长短期记忆网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "101",
+            "entity_type": "other",
+            "description": "词元“I”对应的ID。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "RNN",
+            "entity_type": "model",
+            "description": "循环神经网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "A*",
+            "entity_type": "algorithm",
+            "description": "启发式搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "遗忘门",
+            "entity_type": "algorithm",
+            "description": "如图14.8(b)所示,LSTM围绕单元状态主通道,引入了输入门、遗忘门、输出门等精巧设计。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "I",
+            "entity_type": "other",
+            "description": "词元“I”。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "Sepp Hochreiter",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "博弈论与经济行为",
+            "entity_type": "algorithm",
+            "description": "1944年出版,研究有限资源环境下如何进行最优决策,包括参与者、策略、收益、均衡等概念。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "ResNet",
+            "entity_type": "model",
+            "description": "ResNet是卷积神经网络的一种,由Kaiming He等人提出,用残差连接突破深度训练瓶颈并在视觉任务上全面超越传统方法。<SEP>由微软亚洲研究院何恺明、张祥雨、任少卿、孙剑提出,在ILSVRC 2015中以top-5错误率3.57%获得图像分类冠军,并在ImageNet检测、定位以及COCO检测、分割等多个赛道均获得第一名。<SEP>ResNet成为不可或缺的组件。<SEP>ResNet是基于深度卷积网络的计算机视觉模型，由何恺明等人开发。<SEP>残差连接确保网络具有足够的深度。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-000<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-006<SEP>doc-312bb8a66da4feda136ee4fef86278bb-chunk-007<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "file_path": "第13章卷积神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "寻找获胜神经元",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第二步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "训练",
+            "entity_type": "task",
+            "description": "解决了当时显存和算力瓶颈。",
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "entity_name": "贪婪最佳优先",
+            "entity_type": "algorithm",
+            "description": "启发式搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "Algorithm",
+            "tgt_id": "General通用",
+            "description": "计算速度远快于加性注意力(Concat) ,而且效果更好。<SEP>对比",
+            "keywords": "Concat拼接",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-006",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "LSTM",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于,提出",
+            "weight": 2.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "A*",
+            "tgt_id": "搜索",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "Long Short-Term Memory",
+            "tgt_id": "RNN",
+            "description": "梯度消失",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "搜索",
+            "tgt_id": "贪婪最佳优先",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "遗忘门",
+            "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+            "keywords": "包含,门控记忆",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797164373
+          },
+          {
+            "src_id": "4-2-4编码器结构",
+            "tgt_id": "形成",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "keywords": "隐藏编码",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "下采样层S2",
+            "tgt_id": "卷积层C1",
+            "description": "下采样层S2每个单元的4个输入相加,乘以1个可训练参数,再加上1个可训练偏置。",
+            "keywords": "连接",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-005",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "ResNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "下采样层S2",
+            "tgt_id": "卷积层C3",
+            "description": "C3中的每个特征图是连接到S2中的所有6个或者几个特征图。",
+            "keywords": "连接",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-005",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "提出",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "下采样层S2",
+            "tgt_id": "参数",
+            "description": "下采样层S2共有(2×2+1)×6×(14×14)= 5880个连接,通过每个特征图内共享参数,一共只有6×(1+1)= 12个参数。",
+            "keywords": "组成",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-005",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "NNLM",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec和NNLM都是用稠密词向量来解决N-gram的问题。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-001",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "Winner-Take-All",
+            "tgt_id": "用于",
+            "description": "建立竞争机制。",
+            "keywords": "玻尔兹曼机",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "VGGNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "用于",
+            "tgt_id": "隐藏层",
+            "description": "让V2中对应的神经元激活。",
+            "keywords": "4-2-4编码器结构",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "RNN",
+            "长句",
+            "困难",
+            "LSTM",
+            "遗忘门"
+          ],
+          "low_level": [
+            "第一章导言",
+            "第14章"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 28,
+          "total_relations_found": 22,
+          "entities_after_truncation": 17,
+          "relations_after_truncation": 17,
+          "merged_chunks_count": 18,
+          "final_chunks_count": 1
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "mix",
+      "top_k": 6,
+      "chunk_top_k": 7,
+      "enable_rerank": false,
+      "max_total_tokens": 6000,
+      "max_entity_tokens": 500,
+      "max_relation_tokens": 450
+    },
+    "counts": {
+      "entities": 9,
+      "relationships": 6,
+      "chunks": 2
+    },
+    "references": [
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 2.0,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "归一化",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第一步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Jürgen Schmidhuber",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>Jürgen Schmidhuber是长短期记忆网络的提出者。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Figure 15.9",
+            "entity_type": "concept",
+            "description": "语句经过词元分解再映射到词汇表索引。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-005",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "LSTM",
+            "entity_type": "model",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>LSTM为后来的Attention机制和Transformer架构的诞生构建了重要阶梯。<SEP>LSTM作为序列编码器,用于ELMo的词嵌入表示学习。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004<SEP>doc-2cf64b2b016436d05d42590b4c954459-chunk-004<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md<SEP>第15文本表示方法.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "形成",
+            "entity_type": "UNKNOWN",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Long Short-Term Memory",
+            "entity_type": "model",
+            "description": "长短期记忆网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "101",
+            "entity_type": "other",
+            "description": "词元“I”对应的ID。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "RNN",
+            "entity_type": "model",
+            "description": "循环神经网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "A*",
+            "entity_type": "algorithm",
+            "description": "启发式搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "A*",
+            "tgt_id": "搜索",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "LSTM",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于,提出",
+            "weight": 2.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "4-2-4编码器结构",
+            "tgt_id": "形成",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "keywords": "隐藏编码",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "Long Short-Term Memory",
+            "tgt_id": "RNN",
+            "description": "梯度消失",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "遗忘门",
+            "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+            "keywords": "包含,门控记忆",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797164373
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "Sepp Hochreiter",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          },
+          {
+            "reference_id": "1",
+            "content": "这些层级结构划分纯粹来自“哪\n些词出现在相似句法位置”的共现统计。例如,它从“有一类词总是\n出现在chase/break/smash之前”推断出“大动物”这个类。\nElman的系列实验证明简单循环网络能从序列共现中“发现结构” ,\n从而把“记忆即加工、表征即几何”确立为连接主义序列建模的纲领\n性思想。\n14.1.3 RNN模型分析\n数据与模型\nRNN的输入是音素、字母、词,通常采用One-hot形式的离散向\n量表示,维度等于字母表大小。训练目标通常是让输出逼近下一个\n符号,在形式上输出每个符号的概率,即对下一个离散符号的预测\n分布。\nRNN网络的隐藏层神经元采用Sigmoid类激活函数, 包括logistic\n函数和tanh函数,输出层神经元通常采用softmax形式。\nRNN前向公式\n设时间步t=1,...,T,输入xt→Rd,隐藏状态ht→Rn,输出\nyt→Rk。令隐藏层净输入为at,隐藏状态为ht,输出层净输入为\nzt,而ˆyt是预测,则有:\nat=Wxhxt+Whhht→1+bh (14.3)\nht=tanh(at) (14.4)\nzt=Whyht+by (14.5)\nˆyt=softmax(zt) (14.6)\n其中Wxh→Rn×d,Whh→Rn×n,Why→Rk×n,bh→Rn,by→Rk。\nh0为初始状态(常取零向量) 。\n损失函数\n以序列级交叉熵为例,总损失是各时刻损失之和:\nL=\nT∑\nt=1\nLt, Lt=−\nk∑\nc=1\nyt,clogˆyt,c (14.7)\n下面以逐时刻损失Lt对参数求导。\n\n## 第14章循环神经网络 · 原 PDF 第 6 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n190 14循环神经网络\n3:记⊙为Hadamard积,即逐元素乘\n法;1是全1向量\n反向传播(BPTT)公式\n因为ht同时影响Lt(通过当前输出)和Lt+1,...,LT(通过后续\n状态) ,因此梯度要从后往前累加。\n1.定义误差项\nδt:=ωLωat→Rn (14.8)\n即损失对时刻t隐藏层净输入的梯度。\n2.输出层梯度\nωLt\nωzt\n=ˆyt−yt (softmax +交叉熵) (14.9)\nωL\nωWhy\n=\nT∑\nt=1\nωLt\nωzt\nh⊤t (14.10)\nωL\nωby\n=\nT∑\nt=1\nωLt\nωzt\n(14.11)\n3.误差项的递推(核心)\nδt=ωLωat= ωLtωhtωhtωat/bracehtipupleft/bracehtipdownright/bracehtipdownleft/bracehtipupright\n直接来自当前输出\n+ωLωat+1ωat+1ωhtωhtωat/bracehtipupleft /bracehtipdownright/bracehtipdownleft /bracehtipupright\n来自未来状态\n(14.12)\n逐项写出:\n▶输出层对ht的梯度:∂Lt∂ht=W⊤hy∂Lt∂zt\n▶tanh的导数3:∂ht∂at=1−ht⊙ht\n▶下一时刻净输入对ht的依赖:∂at+1∂ht =W⊤hh\n于是得到误差项递推公式:\nδt=(1−ht⊙ht)⊙\n[\nW⊤hy(ˆyt−yt)+W⊤hhδt+1] (14.13)\n在序列末尾t=T处没有未来项,故\nδT=diag(1−h2T)W⊤hyωLTωzT (14.14)\n4.参数梯度\nωL\nωWhh\n=\nT∑\nt=1\nδth⊤t→1, ωLωWxh=T∑t=1δtx⊤t, ωLωbh=T∑t=1δt\n(14.15)\n\n## 第14章循环神经网络 · 原 PDF 第 7 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.2长短期记忆网络 191\n[7]: Hochreiter et al. (1997), “Long\nShort-Term Memory”\n梯度消失\n1.从“跨时间路径”看梯度。 考虑损失对较早时刻参数的依赖, 把ht\n对ht→k求导,按链式法则沿时间展开:\nωht\nωht→k\n=\nk→1∏\ni=0\nωht→i\nωht→i→1\n=\nk→1∏\ni=0\n(1−ht→i⊙ht→i)Whh (14.16)\n于是εt中来自t+k时刻的贡献包含因子∏k→1i=0diag(1−h2t+i)Whh。\n距离越远(k越大) ,这个乘积就叠乘越多项。\n两个因素会导致乘积衰减。 一是激活函数导数有界且常小于1。 二是\n权重矩阵谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "RNN",
+            "长句",
+            "困难",
+            "LSTM",
+            "遗忘门"
+          ],
+          "low_level": [
+            "第一章导言",
+            "第14章"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 14,
+          "total_relations_found": 8,
+          "entities_after_truncation": 9,
+          "relations_after_truncation": 6,
+          "merged_chunks_count": 14,
+          "final_chunks_count": 2
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "mix",
+      "top_k": 5,
+      "chunk_top_k": 8,
+      "enable_rerank": false,
+      "max_total_tokens": 6700,
+      "max_entity_tokens": 450,
+      "max_relation_tokens": 350
+    },
+    "counts": {
+      "entities": 7,
+      "relationships": 5,
+      "chunks": 3
+    },
+    "references": [
+      "第14章循环神经网络.md",
+      "第一章导言.md"
+    ],
+    "seconds": 1.99,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "归一化",
+            "entity_type": "algorithm",
+            "description": "竞争学习的第一步",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-000",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Jürgen Schmidhuber",
+            "entity_type": "other",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>Jürgen Schmidhuber是长短期记忆网络的提出者。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Figure 15.9",
+            "entity_type": "concept",
+            "description": "语句经过词元分解再映射到词汇表索引。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-005",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "LSTM",
+            "entity_type": "model",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>LSTM为后来的Attention机制和Transformer架构的诞生构建了重要阶梯。<SEP>LSTM作为序列编码器,用于ELMo的词嵌入表示学习。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004<SEP>doc-2cf64b2b016436d05d42590b4c954459-chunk-004<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md<SEP>第15文本表示方法.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "形成",
+            "entity_type": "UNKNOWN",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "entity_name": "Long Short-Term Memory",
+            "entity_type": "model",
+            "description": "长短期记忆网络",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "entity_name": "101",
+            "entity_type": "other",
+            "description": "词元“I”对应的ID。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "A*",
+            "tgt_id": "搜索",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "Jürgen Schmidhuber",
+            "tgt_id": "LSTM",
+            "description": "1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。<SEP>1997年,德国学者Jürgen Schmidhuber提出长短期记忆网络(LSTM)通过在RNN中巧妙引入遗忘门等机制,有选择的关注语句中更重要的词语,缓解了长句遗忘问题,极大推动了神经网络在自然语言处理(NLP)领域的进展。<SEP>1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmidhuber共同提出长短期记忆网络(Long Short-Term Memory, LSTM)。",
+            "keywords": "属于,提出",
+            "weight": 2.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-004",
+            "file_path": "第14章循环神经网络.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "4-2-4编码器结构",
+            "tgt_id": "形成",
+            "description": "隐藏单元开始与可见单元建立正向连接。",
+            "keywords": "隐藏编码",
+            "weight": 1.0,
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-008",
+            "file_path": "第12章无监督学习.md",
+            "created_at": 1797163262
+          },
+          {
+            "src_id": "Long Short-Term Memory",
+            "tgt_id": "RNN",
+            "description": "梯度消失",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "LSTM",
+            "tgt_id": "遗忘门",
+            "description": "LSTM 的遗忘门控制上一时刻细胞状态的保留比例。",
+            "keywords": "包含,门控记忆",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797164373
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          },
+          {
+            "reference_id": "2",
+            "content": "的内容 21\n斯坦(Morgenstern)于1944年出版《博弈论与经济行为》 ,研究\n在有限资源环境下如何进行最优决策,主要包括参与者、策略、收\n益、均衡等概念,这一理论影响了生成对抗网络(GANs) 、对抗性\nAI训练、 多智能体系统、 无人机群体协作、 机器人团队协作等人工\n智能方法。在效用理论方面,冯·诺依曼和摩根斯坦于20世纪50\n年代提出期望效用理论, 研究个体如何在不确定环境下进行最优决\n策以最大化自身的效用(偏好) ,而强化学习的核心思想正是效用\n最大化。\n语言学\n语言的理解过程被视为人类智能的核心之一,哲学家维特根斯坦”\n语言即世界”的论断启发人们对大语言模型的能力边界的思考。\nFigure 1.32:Noam Chomsky\n语言学不但追问”语言和思维是怎样联系起来的”,还为人工智能\n的发展贡献了重要研究方法,现代语言学的创立者弗迪南·德·索\n绪尔(Ferdinand de Saussure,1857—1913)的遗作《普通语言学\n教程》于1916年出版,这部现代语言学及结构主义语言学的开山\n之作提出”语言是人类话语能力的社会产物”,并指出语言结构是\n受规律支配的、”意义是被语言创造出来的”。乔姆斯基(Avram\nNoam Chomsky,1928—) 则于1957年出版 《句法结构》 , 彻底改变\n了20世纪的语言学研究, 奠定了生成语法 (Generative Grammar)\n的基础。他提出形式语言理论,将语言结构抽象成数学模型,其理\n论对计算语言学产生持续的影响。\n1.4本书的内容\nFigure 1.33:本书的内容\n本书的目的,是帮助读者建立AI的总体知识脉络(面) 、掌握AI\n重要算法的原理(点) 。\n人工智能的内容繁多,每个时期有不同的侧重点,在2000年前后\n研究热点是统计机器学习、 支持向量机; 而在当前的2020年代, 基\n\n## 第一章导言 · 原 PDF 第 22 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n22 1引言\n于神经网络的大模型是最受关注的研究领域。作为人工智能导论,\n既要涵盖经典,也要紧跟前沿。\n本书将人工智能的主要内容划分为4个模块, 主题分别是搜索、 学\n习、推理、综合。\n1.4.1搜索\nFigure 1.34:搜索知识板块\n针对不易数学建模的问题,例如最短路径、下棋的最有招数等,人\n工智能发展出一系列搜索方法,称为问题求解(problem solving)。\n此部分介绍搜索的形式化的4个要素,性能评价的4个指标,以\n及算法实现所倚重的2个数据结构。 重点介绍广度优先、 深度优先\n等无信息搜索算法;贪婪最佳优先、A*等启发式搜索算法;模拟\n退火算法;束搜索、遗传算法;面向博弈的alpha-beta剪枝算法、\n蒙特卡洛树搜索等。\n1.4.2学习\n学习无疑是人工智能的核心内容,占本书大约一半的篇幅。从机器\n学习的基本范式、核心要素、理论定理出发,从线性模型过渡到人\n工神经元网络。通过介绍人工神经元网络的3要素,进而从M-P\n模型、感知器Perceptron模型,归纳出更一般的delta学习形式。\n借由感知器在XOR问题上的失败,引出多层感知器MLP以及著\n名的反向传播 (BP) 算法。 在这里, 将支持向量机 (SVM)与MLP\n对比介绍,有助于读者领悟其核心思想与数学原理。\n从大脑视觉原理出发,介绍开启深度学习时代的卷积神经网络,包\n括其结构、特点、性能,以及R-CNN、YOLO、U-Net等衍生网\n络。\n与CNN处理图像二维数据不同, 循环神经网络RNN、 长短期记忆\n网络LSTM处理序列数据, 曾是文本、 语音处理的主要工具。 围绕\n文本表示发展历程, 我们将看到从词袋 (BoW) 模型到词嵌入模型\n(Word2Vec)再到注意力机制,自然语言处理在Transformer诞生\n\n## 第一章导言 · 原 PDF 第 23 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n1.4本书的内容 23\nFigure 1.35:学习知识板块\n后进入新的篇章, 人工智能来到了大模型时代, 语言模型和GPT-1\n到ChatGPT的演进,是本书的重点。\n接下来是早期的生成式模型,包括自组织特征映射网络(SOM),\n以及2024年诺贝尔物理学奖得主的代表作Hopfield网络与Boltz-\nmann机。但新时期的生成式模型将从变分自编码器(VAE)开始,\n逐步引出扩散模型(Diffusion Model) ,以及条件生成模型、多模\n态生成模型。还将涵盖对抗生成网络(GAN)以及流匹配(Flow\nMatching)等有代表性的方法。\n最后,强化学习(Reinforcement Learning)具有不可替代的地位。\n从强化学习5要素和贝尔曼方程出发,梳理其盘根错节的知识体\n系,首先介绍动态规划、时间差分等基础算法,重点涵盖 DQN、\nPPO、GRPO等深度强化学习算法。\n1.4.3推理\nFigure",
+            "file_path": "第一章导言.md",
+            "chunk_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012"
+          },
+          {
+            "reference_id": "1",
+            "content": "这些层级结构划分纯粹来自“哪\n些词出现在相似句法位置”的共现统计。例如,它从“有一类词总是\n出现在chase/break/smash之前”推断出“大动物”这个类。\nElman的系列实验证明简单循环网络能从序列共现中“发现结构” ,\n从而把“记忆即加工、表征即几何”确立为连接主义序列建模的纲领\n性思想。\n14.1.3 RNN模型分析\n数据与模型\nRNN的输入是音素、字母、词,通常采用One-hot形式的离散向\n量表示,维度等于字母表大小。训练目标通常是让输出逼近下一个\n符号,在形式上输出每个符号的概率,即对下一个离散符号的预测\n分布。\nRNN网络的隐藏层神经元采用Sigmoid类激活函数, 包括logistic\n函数和tanh函数,输出层神经元通常采用softmax形式。\nRNN前向公式\n设时间步t=1,...,T,输入xt→Rd,隐藏状态ht→Rn,输出\nyt→Rk。令隐藏层净输入为at,隐藏状态为ht,输出层净输入为\nzt,而ˆyt是预测,则有:\nat=Wxhxt+Whhht→1+bh (14.3)\nht=tanh(at) (14.4)\nzt=Whyht+by (14.5)\nˆyt=softmax(zt) (14.6)\n其中Wxh→Rn×d,Whh→Rn×n,Why→Rk×n,bh→Rn,by→Rk。\nh0为初始状态(常取零向量) 。\n损失函数\n以序列级交叉熵为例,总损失是各时刻损失之和:\nL=\nT∑\nt=1\nLt, Lt=−\nk∑\nc=1\nyt,clogˆyt,c (14.7)\n下面以逐时刻损失Lt对参数求导。\n\n## 第14章循环神经网络 · 原 PDF 第 6 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n190 14循环神经网络\n3:记⊙为Hadamard积,即逐元素乘\n法;1是全1向量\n反向传播(BPTT)公式\n因为ht同时影响Lt(通过当前输出)和Lt+1,...,LT(通过后续\n状态) ,因此梯度要从后往前累加。\n1.定义误差项\nδt:=ωLωat→Rn (14.8)\n即损失对时刻t隐藏层净输入的梯度。\n2.输出层梯度\nωLt\nωzt\n=ˆyt−yt (softmax +交叉熵) (14.9)\nωL\nωWhy\n=\nT∑\nt=1\nωLt\nωzt\nh⊤t (14.10)\nωL\nωby\n=\nT∑\nt=1\nωLt\nωzt\n(14.11)\n3.误差项的递推(核心)\nδt=ωLωat= ωLtωhtωhtωat/bracehtipupleft/bracehtipdownright/bracehtipdownleft/bracehtipupright\n直接来自当前输出\n+ωLωat+1ωat+1ωhtωhtωat/bracehtipupleft /bracehtipdownright/bracehtipdownleft /bracehtipupright\n来自未来状态\n(14.12)\n逐项写出:\n▶输出层对ht的梯度:∂Lt∂ht=W⊤hy∂Lt∂zt\n▶tanh的导数3:∂ht∂at=1−ht⊙ht\n▶下一时刻净输入对ht的依赖:∂at+1∂ht =W⊤hh\n于是得到误差项递推公式:\nδt=(1−ht⊙ht)⊙\n[\nW⊤hy(ˆyt−yt)+W⊤hhδt+1] (14.13)\n在序列末尾t=T处没有未来项,故\nδT=diag(1−h2T)W⊤hyωLTωzT (14.14)\n4.参数梯度\nωL\nωWhh\n=\nT∑\nt=1\nδth⊤t→1, ωLωWxh=T∑t=1δtx⊤t, ωLωbh=T∑t=1δt\n(14.15)\n\n## 第14章循环神经网络 · 原 PDF 第 7 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.2长短期记忆网络 191\n[7]: Hochreiter et al. (1997), “Long\nShort-Term Memory”\n梯度消失\n1.从“跨时间路径”看梯度。 考虑损失对较早时刻参数的依赖, 把ht\n对ht→k求导,按链式法则沿时间展开:\nωht\nωht→k\n=\nk→1∏\ni=0\nωht→i\nωht→i→1\n=\nk→1∏\ni=0\n(1−ht→i⊙ht→i)Whh (14.16)\n于是εt中来自t+k时刻的贡献包含因子∏k→1i=0diag(1−h2t+i)Whh。\n距离越远(k越大) ,这个乘积就叠乘越多项。\n两个因素会导致乘积衰减。 一是激活函数导数有界且常小于1。 二是\n权重矩阵谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          },
+          {
+            "reference_id": "2",
+            "file_path": "第一章导言.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "RNN",
+            "长句",
+            "困难",
+            "LSTM",
+            "遗忘门"
+          ],
+          "low_level": [
+            "第一章导言",
+            "第14章"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 13,
+          "total_relations_found": 7,
+          "entities_after_truncation": 7,
+          "relations_after_truncation": 5,
+          "merged_chunks_count": 14,
+          "final_chunks_count": 3
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "《第一章导言》提到标准 RNN 处理长句时有什么困难？结合第 14 章说明 LSTM 的遗忘门如何缓解这个问题。",
+      "mode": "naive",
+      "top_k": 8,
+      "chunk_top_k": 8,
+      "enable_rerank": false,
+      "max_total_tokens": 6700,
+      "max_entity_tokens": 450,
+      "max_relation_tokens": 350
+    },
+    "counts": {
+      "entities": 0,
+      "relationships": 0,
+      "chunks": 3
+    },
+    "references": [
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 0.04,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [],
+        "relationships": [],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于1,因而随k指数衰减——这就是\n梯度消失,导致误差项εt中的“未来项”几乎传不回来,网络无法\n学到跨度长的依赖。训练表现为短期依赖学得快,长但期依赖学不\n到;等价于BPTT被有效截断在很短的窗口内。\n14.2长短期记忆网络\n1997年,奥地利学者Sepp Hochreiter和德国学者Jürgen Schmid-\nhuber提出长短期记忆网络(Long Short-Term Memory, LSTM)\n[7]。\n为解决梯度消失问题,他们从神经计算原理出发,重构循环单元的\n记忆动力学机制。Hochreiter在1991年的研究中指出,要让误差\n流既不衰减也不爆炸,必须让记忆单元的自连接权重固定为1,且\n激活函数取恒等映射;但仅仅有恒流通道是不够的,系统还需要知\n道何时写入、何时读出、何时遗忘。因此,LSTM的动机是设计一\n种能够选择性保留和遗忘信息的结构, 使关键信息能在数十甚至数\n百个时间步中稳定传递。\n14.2.1门控机制\n如图14.8(b)所示,LSTM围绕单元状态主通道, 引入了输入门、 遗\n忘门、输出门等精巧设计。门控机制通过两种激活函数来实现:\n▶σ:Sigmoid激活函数,输出(0,1)之间的值,充当“门控”比\n例。\n\n## 第14章循环神经网络 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n192 14循环神经网络\nFigure 14.8:RNN与LSTM网络结构\n对比\n▶tanh:双曲正切激活函数,输出(−1,1)之间的值。\n采用与标准RNN相同的输入、输出等符号,并引入一个新变量\nct→1→Rn,表示上一时刻的单元隐藏状态(Hidden State), 以 下\n介绍LSTM门控机制与状态更新的工作原理。\n在每一步时间t,LSTM接收输入xt和上一时刻状态(ht→1,ct→1),\n更新过程如下:\n遗忘门(F orget Gate) :决定保留多少过去的记忆\nft=σ(Wfxt+Ufht→1+bf) (14.17)\nFigure 14.9:遗忘门\n输入门(Input Gate) :决定更新多少新的信息\nit=σ(Wixt+Uiht→1+bi) (14.18)\nFigure 14.10:输入门\n候选记忆(Candidate Cell State) :当前时刻产生的新记忆\ñct=tanh(Wcxt+Ucht→1+bc) (14.19)\nFigure 14.11:状态更新\n更新细胞状态(Cell State) :核心的记忆更新\nct=ft⊙ct→1+it⊙ ̃ct (14.20)\n输出门(Output Gate) :决定输出多少当前的记忆\not=σ(Woxt+Uoht→1+bo) (14.21)\nFigure 14.12:输出门\n更新隐藏状态(Hidden State)\nht=ot⊙tanh(ct) (14.22)\n\n## 第14章循环神经网络 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.3 Seq2Seq 193\n4:在实际训练中并不能保证ft恒等于1,\n连乘结果依然会呈现指数级衰减,只是衰\n减速度比传统RNN慢得多。\n5:主要由Philipp Koehn等人在爱丁堡\n大学主导开发,2007年正式开源发布。\n[59]: Cho et al. (2014), “Learning\nPhrase Representations using RNN En-\ncoder–Decoder for Statistical Machine\nTranslation”\n最终的输出通常为yt=softmax(Wyht+by),具体取决于任务。\n14.2.2缓解梯度消失\n结合标准RNN梯度消失的问题,LSTM解决梯度消失的关键就在\n于状态更新公式:\nct=ft⊙ct→1+it⊙ ̃ct (14.23)\n在标准RNN中,隐藏状态是ht=tanh(Wht→1+...),反向传播\n时梯度必须连乘∏tanh′·W,导致衰减。而在LSTM中,如果遗\n忘门ft≈1,那么ct≈ct→1+it⊙ ̃ct。在求导时:\nωct\nωct→1\n=ft (14.24)\n这意味着梯度在沿时间反向传播时,是线性相加的(加上ft的连\n乘) ,而不是像标准RNN那样通过矩阵和激活函数连乘。只要门\n控ft保持在1附近4,梯度就可以传递到很远的时间步,从而捕\n获长距离依赖。\nLSTM不仅是20世纪被引最高的深度学习论文之一,更在此后近\n二十年的时间里,成为了语音识别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-003"
+          },
+          {
+            "reference_id": "1",
+            "content": "这些层级结构划分纯粹来自“哪\n些词出现在相似句法位置”的共现统计。例如,它从“有一类词总是\n出现在chase/break/smash之前”推断出“大动物”这个类。\nElman的系列实验证明简单循环网络能从序列共现中“发现结构” ,\n从而把“记忆即加工、表征即几何”确立为连接主义序列建模的纲领\n性思想。\n14.1.3 RNN模型分析\n数据与模型\nRNN的输入是音素、字母、词,通常采用One-hot形式的离散向\n量表示,维度等于字母表大小。训练目标通常是让输出逼近下一个\n符号,在形式上输出每个符号的概率,即对下一个离散符号的预测\n分布。\nRNN网络的隐藏层神经元采用Sigmoid类激活函数, 包括logistic\n函数和tanh函数,输出层神经元通常采用softmax形式。\nRNN前向公式\n设时间步t=1,...,T,输入xt→Rd,隐藏状态ht→Rn,输出\nyt→Rk。令隐藏层净输入为at,隐藏状态为ht,输出层净输入为\nzt,而ˆyt是预测,则有:\nat=Wxhxt+Whhht→1+bh (14.3)\nht=tanh(at) (14.4)\nzt=Whyht+by (14.5)\nˆyt=softmax(zt) (14.6)\n其中Wxh→Rn×d,Whh→Rn×n,Why→Rk×n,bh→Rn,by→Rk。\nh0为初始状态(常取零向量) 。\n损失函数\n以序列级交叉熵为例,总损失是各时刻损失之和:\nL=\nT∑\nt=1\nLt, Lt=−\nk∑\nc=1\nyt,clogˆyt,c (14.7)\n下面以逐时刻损失Lt对参数求导。\n\n## 第14章循环神经网络 · 原 PDF 第 6 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n190 14循环神经网络\n3:记⊙为Hadamard积,即逐元素乘\n法;1是全1向量\n反向传播(BPTT)公式\n因为ht同时影响Lt(通过当前输出)和Lt+1,...,LT(通过后续\n状态) ,因此梯度要从后往前累加。\n1.定义误差项\nδt:=ωLωat→Rn (14.8)\n即损失对时刻t隐藏层净输入的梯度。\n2.输出层梯度\nωLt\nωzt\n=ˆyt−yt (softmax +交叉熵) (14.9)\nωL\nωWhy\n=\nT∑\nt=1\nωLt\nωzt\nh⊤t (14.10)\nωL\nωby\n=\nT∑\nt=1\nωLt\nωzt\n(14.11)\n3.误差项的递推(核心)\nδt=ωLωat= ωLtωhtωhtωat/bracehtipupleft/bracehtipdownright/bracehtipdownleft/bracehtipupright\n直接来自当前输出\n+ωLωat+1ωat+1ωhtωhtωat/bracehtipupleft /bracehtipdownright/bracehtipdownleft /bracehtipupright\n来自未来状态\n(14.12)\n逐项写出:\n▶输出层对ht的梯度:∂Lt∂ht=W⊤hy∂Lt∂zt\n▶tanh的导数3:∂ht∂at=1−ht⊙ht\n▶下一时刻净输入对ht的依赖:∂at+1∂ht =W⊤hh\n于是得到误差项递推公式:\nδt=(1−ht⊙ht)⊙\n[\nW⊤hy(ˆyt−yt)+W⊤hhδt+1] (14.13)\n在序列末尾t=T处没有未来项,故\nδT=diag(1−h2T)W⊤hyωLTωzT (14.14)\n4.参数梯度\nωL\nωWhh\n=\nT∑\nt=1\nδth⊤t→1, ωLωWxh=T∑t=1δtx⊤t, ωLωbh=T∑t=1δt\n(14.15)\n\n## 第14章循环神经网络 · 原 PDF 第 7 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.2长短期记忆网络 191\n[7]: Hochreiter et al. (1997), “Long\nShort-Term Memory”\n梯度消失\n1.从“跨时间路径”看梯度。 考虑损失对较早时刻参数的依赖, 把ht\n对ht→k求导,按链式法则沿时间展开:\nωht\nωht→k\n=\nk→1∏\ni=0\nωht→i\nωht→i→1\n=\nk→1∏\ni=0\n(1−ht→i⊙ht→i)Whh (14.16)\n于是εt中来自t+k时刻的贡献包含因子∏k→1i=0diag(1−h2t+i)Whh。\n距离越远(k越大) ,这个乘积就叠乘越多项。\n两个因素会导致乘积衰减。 一是激活函数导数有界且常小于1。 二是\n权重矩阵谱半径∏Whh的范数大致随ρ(Whh)k变化。 若ρ(Whh)<\n1,长期依赖的梯度呈指数级缩小;若ρ(Whh)>1,则可能指数爆\n炸(梯度爆炸) 。\n两个因素叠加:k步之前的信号对当前梯度的贡献与(谱半径×\ntanh′尺度)k相关,通常远小于",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-002"
+          },
+          {
+            "reference_id": "1",
+            "content": "别、机器翻译和时间序列预测等领\n域的事实标准。虽然LSTM并没有根除长距离依赖与梯度消失的\n数学根源,但为后来Attention机制和Transformer架构的诞生构\n建了重要阶梯。\n14.3 Seq2Seq\n在2014年之前,以Moses5为代表的统计机器翻译(Statistical\nMachine Translation, SMT)方法依赖人工特征设计和复杂的语言\n学规则(分词、对齐、调序等)占据机器翻译领域的统治地位。\n虽然深度学习在图像和语音识别中取得了巨大成功, 但当时流行的\n深度神经网络 (DNN) 有一个硬性前提: 输入和输出的维度必须是\n固定的(Fixed dimensionality) 。然而,自然语言句子的长度却千\n变万化。因此,神经网络只能当作辅助工具(比如给传统翻译系统\n打分或重排) ,无法实现真正的“端到端”翻译。\n2014年,Bengio团队提出了“序列到序列”[59]方法,开发了一种基\n于循环神经网络的“编码器-解码器(Encoder-Decoder) ”框架,如\n图14.13所示,将变长的输入序列压缩为一个固定长度的上下文向\n量(Context Vector) ,再由解码器生成输出序列。不过,受限于当\n时的算力,他们主要使用了轻量级的GRU(门控循环单元) ,且模\n\n## 第14章循环神经网络 · 原 PDF 第 10 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n194 14循环神经网络\n6: 2013年3月,Google收购了Ilya\nSutskever与其导师Geoffrey Hinton\n等人共同创立的 DNNResearch公 司。\nIlya正式加入Google, 并被聘为Google\nBrain的研究科学家。\n[60]: Sutskever et al. (2014), “Sequence\nto Sequence Learning with Neural Net-\nworks”\n[61]: Bahdanau et al. (2015), “Neural\nMachine Translation by Jointly Learn-\ning to Align and Translate”\n型更多是作为传统统计机器翻译系统的重排器(Reranker)来验证\n效果。\nFigure 14.13:基于编码器-解码器的\nseq2seq框架将输入序列压缩为固定长度\n的上下文语义编码c\nGoogle Brain的研究科学家Ilya Sutskever6洞察到语言对实现通\n用人工智能的重要性,他想进一步验证:深度神经网络在图像识别\n上的强大能力,否从像素空间平移到文本的序列空间?\nSutskever敏锐地察觉到Seq2Seq架构的巨大潜力。 他利用Google\n的算力和数据优势, 使用具有四层的深度LSTM模型, 在大规模英\n法翻译任务上取得了业界最佳成绩,确立了“Seq2Seq”[60]多任务通\n用范式,开启了神经机器翻译 (Neural Machine Translation,NMT)\n新时代。\n然而,固定长度上下文向量c限制了Seq2Seq模型编解码的能力,\n尤其是处理长句时,存在三个相互关联的问题:\n▶信息瓶颈。无论源句多长,编码器都必须把所有语义信息压\n缩进一个向量,导致长句信息无法完整保留。\n▶长句性能下降。 实验表明, 随着输入句子变长, 基础encoder–\ndecoder模型的翻译质量会明显下降。\n▶对齐能力不足。无法学习源词和目标词之间的对应关系,很\n难解释“当前生成的目标词到底来自源句哪些位置” 。\n14.4注意力模型\n14.4.1 Bahdanau注意力\n2015年,在Yoshua Bengio团队实习的Dzmitry Bahdanau(出\n生于白俄罗斯,当时是德国雅各布大学研究生二年级学生)针对\nSeq2Seq框架的瓶颈问题,设计了一种“target-source”的对齐机制,\n并将模型命名为RNNsearch [61]。\n设源语言句子词向量序列为:\nX=(x1,...,xTx),xi→RKx (14.25)\n\n## 第14章循环神经网络 · 原 PDF 第 11 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.4注意力模型 195\n翻译后的目标语言句子的词向量序列:\nY=(y1,...,yTy),yi→RKy, (14.26)\n其中词向量采用独热编码,Kx与Ky分别为源语言与目标语言的\n词表大小,Tx与Ty分别为源语言与目标语言的句子长度。\nFigure 14.14:双向RNN编码\nBahdanau对Seq2Seq架构的改动主要有两点:\n1.编码器升级为双向RNN(BiRNN)\n为了让每个词的表示不仅包含它前面的信息,还包含它后面的信\n息, 作者使用了双向RNN。 将前向和后向的隐藏状态拼接起来, 形\n成注释向量 (Annotation,hj) : 编码器使用双向RNN(BiRNN)逐\n词读取源句子,分别得到前向与后向隐状态:\n−→hj=−− −→RNN(xj,−→hj→1), ≃−hj=≃− −−RNN(xj,≃−hj+1) (14.27)\n将两者拼接, 得到第j个位置的编码器表示 (同时包含前文与后文\n信息) :\nhj=\n[−→hj;≃−hj] (14.28)\n2.解码器引入注意力机制\nRNNsearch的关键创新是设计了目标语句与源语句之间的“软对\n齐” (Soft Alignment / Attention) ,这是本文的灵魂所在。\n解码器在生成目标词yi时, 不再依",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-004"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "naive",
+        "keywords": {
+          "high_level": [],
+          "low_level": []
+        },
+        "processing_info": {
+          "total_chunks_found": 8,
+          "final_chunks_count": 3
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "Word2Vec、GloVe 和 FastText 如何处理未登录词？",
+      "mode": "mix",
+      "top_k": 6,
+      "chunk_top_k": 7,
+      "enable_rerank": false,
+      "max_total_tokens": 6000,
+      "max_entity_tokens": 500,
+      "max_relation_tokens": 450
+    },
+    "counts": {
+      "entities": 8,
+      "relationships": 10,
+      "chunks": 2
+    },
+    "references": [
+      "第15文本表示方法.md",
+      "第13章卷积神经网络.md"
+    ],
+    "seconds": 1.89,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "GloVe",
+            "entity_type": "model",
+            "description": "GloVe是一种稠密嵌入表示方法。<SEP>GloVe是一种全局向量模型，通过全局词-词共现矩阵学习词的向量表示，解决了Word2Vec的未登录词问题。<SEP>GloVe模型不断在全局信息融合、多义词表示等难点提升性能。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第15文本表示方法.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "entity_name": "搜索",
+            "entity_type": "UNKNOWN",
+            "description": "搜索的形式化的4个要素之一。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "entity_name": "Model",
+            "entity_type": "UNKNOWN",
+            "description": "Word2Vec是一种稠密嵌入表示方法。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797164321
+          },
+          {
+            "entity_name": "深度优先",
+            "entity_type": "algorithm",
+            "description": "无信息搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Word2Vec",
+            "entity_type": "model",
+            "description": "Word2Vec是一种稠密嵌入表示方法。<SEP>Word2Vec是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。<SEP>Word2Vec是一种通过神经网络学习单词低维稠密向量表示的模型，使得上下文相近的词在向量空间中彼此靠近。<SEP>Word2Vec是基于神经网络学习的词向量表示方法，由Mikolov等人提出。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第15文本表示方法.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "模拟退火算法",
+            "entity_type": "algorithm",
+            "description": "模拟退火算法是一种优化算法，其激活机制与Metropolis准则相关。<SEP>一种启发式搜索算法。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-006<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第12章无监督学习.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "FastText",
+            "entity_type": "model",
+            "description": "FastText是一种稠密嵌入表示方法。<SEP>FastText是一种通过子词拆分和重组解决未登录词问题的模型。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "entity_name": "全局注意力机制",
+            "entity_type": "UNKNOWN",
+            "description": "生成当前目标词时考虑编码器所有隐藏状态。",
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "ELMo",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec和ELMo都是通过神经网络学习词向量表示，但Word2Vec侧重于局部上下文窗口，而ELMo侧重于基于整句上下文的动态编码。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "搜索",
+            "tgt_id": "深度优先",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "ELMo",
+            "tgt_id": "GloVe",
+            "description": "GloVe和ELMo都是全局向量模型，但GloVe侧重于全局共现统计，而ELMo侧重于基于整句上下文的动态编码。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "搜索",
+            "tgt_id": "模拟退火算法",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "ELMo",
+            "tgt_id": "Model",
+            "description": "ELMo是一种动态嵌入表示方法。",
+            "keywords": "动态嵌入表示",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "全局注意力机制",
+            "tgt_id": "解码器状态ht",
+            "description": "生成当前目标词时考虑编码器所有隐藏状态。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "ELMo",
+            "tgt_id": "FastText",
+            "description": "FastText和ELMo都是通过神经网络学习词向量表示，但FastText侧重于子词拆分和重组，而ELMo侧重于基于整句上下文的动态编码。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "ResNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          },
+          {
+            "src_id": "Algorithm",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec是一种稠密嵌入表示方法。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "AlexNet",
+            "tgt_id": "训练",
+            "description": "当时显存和算力瓶颈。",
+            "keywords": "解决",
+            "weight": 1.0,
+            "source_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006",
+            "file_path": "第13章卷积神经网络.md",
+            "created_at": 1797163402
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "表现更好, 对低频词的表示精度更高。Skip-gram\n的另一个显著特性是能捕捉词向量空间中的语义关系, 使得经典的\n类比运算成为可能:queen=king-man+women.\nFigure 15.5:Skip-gram网 络 结 构:\n10,000维独热输入经Embedding layer\n得到300维词向量,再由Output layer\n给出各上下文词的得分。\n图15.5展示了Skip-gram如何将离散的词(One-hot)转化为包含\n语义的稠密向量(Embedding) ,并通过神经网络学习“词与词之间\n共现关系”的过程。\n首先输入中心词的One-Hot编码(最左侧红框),其维度为词表\n(Vocabulary)的大小,此处为10,000。\n隐藏层:Embedding层(绿色框)结构: 全连接层 (Fully connected)。\n进一步通过全连接层将这个10,000维的稀疏向量压缩为300维的\n稠密向量。\n这个低维向量就是词嵌入(Word Embedding)表示,包含了这个\n词的语义信息。\n输出层同样采用全连接层(蓝色框),将得到的300维词向量重新\n映射回10,000维的词表空间。\n模型输出的这10,000个数值(最右侧)代表了词表中每个词作为\n“上下文词”的得分(Scores)。2模型希望真实出现在目标词周围的\n上下文词, 其对应的概率 (或得分) 越高越好 (比如图中的0.71可\n能对应真实的上下文词) ,而其他不相关的词得分越低越好。\n两种架构在训练完成后,输出层(分类器)的参数通常被丢弃,只\n保留输入层的词向量矩阵作为最终的词表示。\nWord2Vec通过神经网络学习得到单词的低维稠密向量表示,使上\n下文相近的词在向量空间中彼此靠近, 从而成功捕捉了词的语义信\n息。但Word2Vec仍然面临三大挑战:\n\n## 第15文本表示方法 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n206 15文本表示方法\n▶上下文窗口问题:使用固定大小的上下文窗口,难以捕捉全\n局长距离依赖。\n▶未登录词问题:词表中没有出现过的词,不能生成词的向量。\n▶多义词问题:每个词对应一个向量,无法区分多义词的不同\n含义。\n15.2.3 GloVe\n2014年, 斯坦福大学Pennington等人于提出GloVe(Global Vectors\nfor Word Representation)。\n与Word2Vec不同,GloVe的出发点是全局词-词共现矩阵。它扫\n描整个语料集合,统计每一对词在指定窗口内共同出现的频次,然\n后直接以这个计数为目标来学习向量。\nWord2Vec每次只看一个局部窗口,通过大量局部预测的累积来\n间接捕捉全局规律。而GloVe则一次性利用整个语料的全局共现\n统计,直接在共现矩阵上优化。最终产出也是低维稠密、语义相\n近则距离相近的静态向量,在词类比、命名实体识别等任务上与\nWord2Vec表现相当。\nGloVe结合了全局矩阵分解和局部上下文窗口两类方法的优势, 但\n未登录词问题和多义词问题仍未解决。\n15.2.4 FastText\n2016年,Facebook AI Research研究员Mikolov等人提出FastText,\n通过子词(字符n-gram)拆分和重组,为解决未登录词问题提供\n了一个解决方案。\nWord2Vec将每个词视为不可分割的原子单位,FastText改变了这\n一假设:一个词的向量不再是一个独立的参数,而是由该词内部所\n有字符n-gram的向量求和得到。\n以英文单词“where”为例 (假设n=3),FastText会提取<wh、whe、\nher、ere、re>等字符片段(<和>用于标记词首词尾) ,再加上\n整个词<where>本身作为一个特殊n-gram,最终“where”的向量\n就是所有这些片段向量的叠加。\n当模型遇到一个训练时从未见过的词(如拼写变体“ goood”或新\n出现的专有名词),Word2Vec无法给出任何有意义的向量,而\nFastText可以通过该词包含的已知子词 (例如“goo”和“od” ) 向量组\n合出一个合理的表示。\n至此,只剩下多义词问题仍未解决。\n\n## 第15文本表示方法 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.3动态嵌入表示 207\n15.3动态嵌入表示\n同一个词在不同语境下应该有不同的向量表示,例如:\n▶I need to visit thebankto deposit my paycheck.\n▶The riverbankwas lined with willow trees.\n“bank”在以上两句中分别表示“银行”与“河岸” , 但无论是Word2Vec、\nGloVe还是FastText,每个词都只有一个固定的向量。 “bank”出现\n在“河岸”和“银行”两种语境中时,向量表示完全相同。\n15.3.1 ELMo\n为解决困扰文本表示多年的多义词问题,Peters等人在2018年提\n出了ELMo(Embeddings from Language Models) , 首次系统性地\n将词表示从“静态查表”转变为“基于整句上下文的动态编码” 。\nELMo的突破点在",
+            "file_path": "第15文本表示方法.md",
+            "chunk_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003"
+          },
+          {
+            "reference_id": "2",
+            "content": "训练,解决了当时显存和算力瓶颈。\nFigure 13.17:Nvidia RTX 580,显存\n只有3G。 AlexNet把更深的网络、 更强的非线性、 更有效的正则化、GPU算\n力和大规模数据组合在一起, 证明了端到端深度特征学习可以胜过\n传统手工特征方法。\n13.4.2 VGG Net\nVGGNet由牛津大学视觉几何组提出,在ILSVRC 2014分类任务\n中获得第二名,定位任务第一名。其设计原则非常简单:\n▶全部使用3×3卷积核: 两个3×3卷积堆叠的感受野等价于\n一个5×5卷积,但参数更少、非线性更强。\n\n## 第13章卷积神经网络 · 原 PDF 第 13 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n13.4深度卷积网络 175\n▶统一使用2×2最大池化,步长为2。\nVGG-16有13个卷积层和3个全连接层, 共16个权重层。VGG-19\n有16个卷积层和3个全连接层,共19个权重层。训练时使用多\n尺度图像增强,全连接层使用Dropout抑制过拟合。VGG的主要\n贡献不是提出特别复杂的新模块,而是系统证明:在卷积神经网络\n中,使用小卷积核并增加深度,可以显著提升表示能力。其结构极\n为规整,后来常被用作检测和分割任务的骨干网络。\n13.4.3 GoogleNet\nGoogLeNet由Google的研究团队Christian Szegedy等人提出, 在\nILSVRC 2014中以top-5错误率约6.67%夺冠,参数量仅约700\n万,远低于AlexNet。\nFigure 13.18:Inception模块的V3版\n本,用两个3×3替换了5×5GoogLeNet的核心创新是如图13.18所示的Inception模块:\n▶同一层内并行使用1×1、3×3、5×5卷积和3×3最大池化;\n▶在3×3、5×5卷积前以及池化后加入1×1卷积,用于降维\n和增强非线性;\n▶各分支输出在通道维度上拼接,实现多尺度特征融合。\n1×1卷积在这里非常关键:一方面降低通道数、减少计算量;另\n一方面在相同空间位置上做跨通道非线性变换。Inception模块后\n续发展出v2、v3等多种变形改进版本。\n从神经网络发展史看,VGGNet巩固了“深度+小卷积核”的表征\n范式,而GoogLeNet则把网络结构设计从单纯堆叠层数推进到模\n块化、多尺度和计算效率优化。\n13.4.4 ResNet\n残差网络 (Residual Network,ResNet) 由微软亚洲研究院何恺明、\n张祥雨、任少卿、孙剑提出,在ILSVRC 2015中以top-5错误率\n3.57%获得图像分类冠军,并在ImageNet检测、 定位以及COCO\n检测、分割等多个赛道均获得第一名。\n在ResNet之前,简单堆叠更多层并不会持续带来性能提升。当网\n络深度超过一定范围后,更深的网络训练误差和测试误差都会上\n升。这不是过拟合,而是优化困难导致的退化问题。\n\n## 第13章卷积神经网络 · 原 PDF 第 14 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n176 13卷积神经网络\n[48]: Zoph et al. (2017), “Neural Ar-\nchitecture Search with Reinforcement\nLearning”\n传统网络直接拟合目标映射h(x),而ResNet改为拟合残差h(x)→\nx,其原理是将目标函数拆分成两部分:恒等函数和残差函数:\nh(x)= x/bracehtipupleft/bracehtipdownright/bracehtipdownleft/bracehtipupright\n恒等函数\n+(h(x)→x)/bracehtipupleft /bracehtipdownright/bracehtipdownleft /bracehtipupright\n残差函数\n(13.4)\n残差f(x,ε)=h(x)→x由一个或多个卷积层拟合,而x通过恒等\n捷径连接直接加到变换输出上。如果最优映射接近恒等映射,网络\n只需把f(x,ε)推向零,因此比直接拟合恒等映射更容易,并且带\n来了显著优势:\n▶梯度可以通过恒等映射直接回传,缓解梯度消失;\n▶网络至少可以退化为恒等映射,保证深层网络不会比浅层网\n络更差;\n▶使得训练上百层甚至上千层的网络成为可能。\nFigure 13.19:resnet跨层连接示意图\n残差模块的结构简单,若维度匹配,使用无参数恒等映射;若维度\n不匹配,通常用1×1卷积进行投影对齐。深层版本如ResNet-50、\nResNet-101、ResNet-152使用Bottleneck结构:先用1×1卷积\n降维,再用3×3卷积提取特征,最后用1×1卷积升维,从而在\n保持深度的同时降低计算量。\n残差连接以模块化的形式(Residual Block)成为后续几乎所有深\n层网络的基础组件,\nFigure 13.20:ResNet成为不可或缺的\n组件\n13.4.5神经网络架构搜索\nResNet之后,人们认为难以再依赖人工设计出更好的神经网络结\n构。因此,Barret Zoph和Quoc Le等人提出神经网络架构搜索",
+            "file_path": "第13章卷积神经网络.md",
+            "chunk_id": "doc-312bb8a66da4feda136ee4fef86278bb-chunk-006"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第15文本表示方法.md"
+          },
+          {
+            "reference_id": "2",
+            "file_path": "第13章卷积神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "处理",
+            "未登录词"
+          ],
+          "low_level": [
+            "Word2Vec",
+            "GloVe",
+            "FastText"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 15,
+          "total_relations_found": 35,
+          "entities_after_truncation": 8,
+          "relations_after_truncation": 10,
+          "merged_chunks_count": 13,
+          "final_chunks_count": 2
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "Word2Vec、GloVe 和 FastText 如何处理未登录词？",
+      "mode": "mix",
+      "top_k": 5,
+      "chunk_top_k": 8,
+      "enable_rerank": false,
+      "max_total_tokens": 6700,
+      "max_entity_tokens": 450,
+      "max_relation_tokens": 350
+    },
+    "counts": {
+      "entities": 7,
+      "relationships": 7,
+      "chunks": 3
+    },
+    "references": [
+      "第15文本表示方法.md",
+      "第14章循环神经网络.md"
+    ],
+    "seconds": 1.71,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [
+          {
+            "entity_name": "GloVe",
+            "entity_type": "model",
+            "description": "GloVe是一种稠密嵌入表示方法。<SEP>GloVe是一种全局向量模型，通过全局词-词共现矩阵学习词的向量表示，解决了Word2Vec的未登录词问题。<SEP>GloVe模型不断在全局信息融合、多义词表示等难点提升性能。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第15文本表示方法.md<SEP>第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "entity_name": "搜索",
+            "entity_type": "UNKNOWN",
+            "description": "搜索的形式化的4个要素之一。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "entity_name": "Model",
+            "entity_type": "UNKNOWN",
+            "description": "Word2Vec是一种稠密嵌入表示方法。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-006",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797164321
+          },
+          {
+            "entity_name": "深度优先",
+            "entity_type": "algorithm",
+            "description": "无信息搜索算法。",
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "Word2Vec",
+            "entity_type": "model",
+            "description": "Word2Vec是一种稠密嵌入表示方法。<SEP>Word2Vec是用稠密词向量来解决N-gram以离散符号为统计单位的问题,利用词语的相似性来缓解稀疏问题。<SEP>Word2Vec是一种通过神经网络学习单词低维稠密向量表示的模型，使得上下文相近的词在向量空间中彼此靠近。<SEP>Word2Vec是基于神经网络学习的词向量表示方法，由Mikolov等人提出。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-001<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-002<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-005",
+            "file_path": "第15文本表示方法.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "模拟退火算法",
+            "entity_type": "algorithm",
+            "description": "模拟退火算法是一种优化算法，其激活机制与Metropolis准则相关。<SEP>一种启发式搜索算法。",
+            "source_id": "doc-d89cb2efe34a93cdf23743636afaf2cb-chunk-006<SEP>doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第12章无监督学习.md<SEP>第一章导言.md",
+            "created_at": 1797164308
+          },
+          {
+            "entity_name": "FastText",
+            "entity_type": "model",
+            "description": "FastText是一种稠密嵌入表示方法。<SEP>FastText是一种通过子词拆分和重组解决未登录词问题的模型。",
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000<SEP>doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          }
+        ],
+        "relationships": [
+          {
+            "src_id": "ELMo",
+            "tgt_id": "Word2Vec",
+            "description": "Word2Vec和ELMo都是通过神经网络学习词向量表示，但Word2Vec侧重于局部上下文窗口，而ELMo侧重于基于整句上下文的动态编码。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "搜索",
+            "tgt_id": "深度优先",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "ELMo",
+            "tgt_id": "GloVe",
+            "description": "GloVe和ELMo都是全局向量模型，但GloVe侧重于全局共现统计，而ELMo侧重于基于整句上下文的动态编码。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "搜索",
+            "tgt_id": "模拟退火算法",
+            "description": "搜索的形式化的4个要素之一。",
+            "keywords": "属于",
+            "weight": 1.0,
+            "source_id": "doc-c650c239b2a47418fcf1692c4a10f792-chunk-012",
+            "file_path": "第一章导言.md",
+            "created_at": 1797164321
+          },
+          {
+            "src_id": "ELMo",
+            "tgt_id": "Model",
+            "description": "ELMo是一种动态嵌入表示方法。",
+            "keywords": "动态嵌入表示",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-000",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          },
+          {
+            "src_id": "全局注意力机制",
+            "tgt_id": "解码器状态ht",
+            "description": "生成当前目标词时考虑编码器所有隐藏状态。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-005",
+            "file_path": "第14章循环神经网络.md",
+            "created_at": 1797162869
+          },
+          {
+            "src_id": "ELMo",
+            "tgt_id": "FastText",
+            "description": "FastText和ELMo都是通过神经网络学习词向量表示，但FastText侧重于子词拆分和重组，而ELMo侧重于基于整句上下文的动态编码。",
+            "keywords": "对比",
+            "weight": 1.0,
+            "source_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003",
+            "file_path": "第15文本表示方法.md",
+            "created_at": 1797163607
+          }
+        ],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "表现更好, 对低频词的表示精度更高。Skip-gram\n的另一个显著特性是能捕捉词向量空间中的语义关系, 使得经典的\n类比运算成为可能:queen=king-man+women.\nFigure 15.5:Skip-gram网 络 结 构:\n10,000维独热输入经Embedding layer\n得到300维词向量,再由Output layer\n给出各上下文词的得分。\n图15.5展示了Skip-gram如何将离散的词(One-hot)转化为包含\n语义的稠密向量(Embedding) ,并通过神经网络学习“词与词之间\n共现关系”的过程。\n首先输入中心词的One-Hot编码(最左侧红框),其维度为词表\n(Vocabulary)的大小,此处为10,000。\n隐藏层:Embedding层(绿色框)结构: 全连接层 (Fully connected)。\n进一步通过全连接层将这个10,000维的稀疏向量压缩为300维的\n稠密向量。\n这个低维向量就是词嵌入(Word Embedding)表示,包含了这个\n词的语义信息。\n输出层同样采用全连接层(蓝色框),将得到的300维词向量重新\n映射回10,000维的词表空间。\n模型输出的这10,000个数值(最右侧)代表了词表中每个词作为\n“上下文词”的得分(Scores)。2模型希望真实出现在目标词周围的\n上下文词, 其对应的概率 (或得分) 越高越好 (比如图中的0.71可\n能对应真实的上下文词) ,而其他不相关的词得分越低越好。\n两种架构在训练完成后,输出层(分类器)的参数通常被丢弃,只\n保留输入层的词向量矩阵作为最终的词表示。\nWord2Vec通过神经网络学习得到单词的低维稠密向量表示,使上\n下文相近的词在向量空间中彼此靠近, 从而成功捕捉了词的语义信\n息。但Word2Vec仍然面临三大挑战:\n\n## 第15文本表示方法 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n206 15文本表示方法\n▶上下文窗口问题:使用固定大小的上下文窗口,难以捕捉全\n局长距离依赖。\n▶未登录词问题:词表中没有出现过的词,不能生成词的向量。\n▶多义词问题:每个词对应一个向量,无法区分多义词的不同\n含义。\n15.2.3 GloVe\n2014年, 斯坦福大学Pennington等人于提出GloVe(Global Vectors\nfor Word Representation)。\n与Word2Vec不同,GloVe的出发点是全局词-词共现矩阵。它扫\n描整个语料集合,统计每一对词在指定窗口内共同出现的频次,然\n后直接以这个计数为目标来学习向量。\nWord2Vec每次只看一个局部窗口,通过大量局部预测的累积来\n间接捕捉全局规律。而GloVe则一次性利用整个语料的全局共现\n统计,直接在共现矩阵上优化。最终产出也是低维稠密、语义相\n近则距离相近的静态向量,在词类比、命名实体识别等任务上与\nWord2Vec表现相当。\nGloVe结合了全局矩阵分解和局部上下文窗口两类方法的优势, 但\n未登录词问题和多义词问题仍未解决。\n15.2.4 FastText\n2016年,Facebook AI Research研究员Mikolov等人提出FastText,\n通过子词(字符n-gram)拆分和重组,为解决未登录词问题提供\n了一个解决方案。\nWord2Vec将每个词视为不可分割的原子单位,FastText改变了这\n一假设:一个词的向量不再是一个独立的参数,而是由该词内部所\n有字符n-gram的向量求和得到。\n以英文单词“where”为例 (假设n=3),FastText会提取<wh、whe、\nher、ere、re>等字符片段(<和>用于标记词首词尾) ,再加上\n整个词<where>本身作为一个特殊n-gram,最终“where”的向量\n就是所有这些片段向量的叠加。\n当模型遇到一个训练时从未见过的词(如拼写变体“ goood”或新\n出现的专有名词),Word2Vec无法给出任何有意义的向量,而\nFastText可以通过该词包含的已知子词 (例如“goo”和“od” ) 向量组\n合出一个合理的表示。\n至此,只剩下多义词问题仍未解决。\n\n## 第15文本表示方法 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.3动态嵌入表示 207\n15.3动态嵌入表示\n同一个词在不同语境下应该有不同的向量表示,例如:\n▶I need to visit thebankto deposit my paycheck.\n▶The riverbankwas lined with willow trees.\n“bank”在以上两句中分别表示“银行”与“河岸” , 但无论是Word2Vec、\nGloVe还是FastText,每个词都只有一个固定的向量。 “bank”出现\n在“河岸”和“银行”两种语境中时,向量表示完全相同。\n15.3.1 ELMo\n为解决困扰文本表示多年的多义词问题,Peters等人在2018年提\n出了ELMo(Embeddings from Language Models) , 首次系统性地\n将词表示从“静态查表”转变为“基于整句上下文的动态编码” 。\nELMo的突破点在",
+            "file_path": "第15文本表示方法.md",
+            "chunk_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003"
+          },
+          {
+            "reference_id": "2",
+            "content": "到第j个位置的编码器表示 (同时包含前文与后文\n信息) :\nhj=\n[−→hj;≃−hj] (14.28)\n2.解码器引入注意力机制\nRNNsearch的关键创新是设计了目标语句与源语句之间的“软对\n齐” (Soft Alignment / Attention) ,这是本文的灵魂所在。\n解码器在生成目标词yi时, 不再依赖一个全局的上下文向量c,而\n是如图14.15所示计算一个动态上下文向量ci。\nFigure 14.15:固定长度的上下文编码c\n改为动态上下文向量ci\n“软对齐”分为3个步骤实现:\n首先是打分(Scoring):解码器当前的隐藏状态si→1与源句子的\n每一个词的注释向量hj进行打分,计算出匹配程度eij。\neij=a(si→1,hj) (14.29)\n\n## 第14章循环神经网络 · 原 PDF 第 12 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n196 14循环神经网络\n7:两个向量的融合方式是逐元素相加, 因\n此称为加性注意力(Additive Attention)\n其中a通过一个小型神经网络实现:\neij=v⊤atanh(Wasi→1+Uahj) (14.30)\n这个公式明确展示了网络内部的线性变换与非线性激活过程: 首先\n将解码器状态si→1和编码器状态hj分别通过权重矩阵Wa和Ua\n投影到同一个维度空间中,然后将它们相加(+)。7。将相加后的\n结果输入到tanh非线性激活函数中,生成一个中间向量,再与一\n个可学习的向量va进行点积,得到一个标量分数。va不是人工设\n定的,它是神经网络的参数(Weights)之一。\n其次是计算注意力权重。通过Softmax将打分转化为概率分布αij\n(即注意力权重) 。\nαij= exp(eij)∑Tx\nk=1exp(eik)\n(14.31)\n传统的统计翻译用的是“硬对齐” (一个词只能对应一个词) ,而这里\n使用的是连续的、概率分布的“软对齐” (一个词可以按不同权重对\n应多个词) 。这种机制是可微的,可以通过反向传播联合训练。\n最后是构建专属上下文。用这些权重对源句子的所有注释向量hj\n进行加权求和,得到针对当前词的专属上下文向量ci。\nci=\nTx∑\nj=1\nαijhj (14.32)\n这个公式可以通俗理解:解码器在翻译每个词时,都会“回头看”一\n遍源句子,并根据当前需要,动态地把“注意力”分配给源句子中最\n相关的词。 注意力机制有很好的可解释性: 如图14.16展示了注意力\n权重矩阵,人们可以直观地看到模型在生成某个法语词时,到底在\n盯着哪个英语词看 (比如法语中的”l’”实际上同时包含了英语”the”\n和”man”的信息) 。这在黑盒的深度学习中是非常难得的。\nFigure 14.16:注意力权重矩阵 RNNsearch通过引入动态上下文编码和对齐 (注意力) 机制, 打破\n了固定长度向量的瓶颈,极大地提升了长句翻译的质量,在长句上\n远超基础模型,甚至追平了传统统计机器翻译Moses系统。\n分析\nBahdanau注意力通过矩阵Wa和Ua把两者投影到同一维度再相\n加,天然解决了维度不一致的问题。因此加性注意力对维度没有限\n制,在小维度下(如论文中只有1000维)表现稳定,并且融合了\n非线性。\n但这种加性注意力的缺点也同样明显:计算涉及矩阵乘法Wa和\nUa以及tanh激活,结构复杂。全局注意力计算在生成每一个目\n\n## 第14章循环神经网络 · 原 PDF 第 13 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n14.4注意力模型 197\n8:出生于越南,中文常译作梁明胜,后\n任Google DeepMind高级研究科学家,\n主导AlphaGeometry及Gemini Deep\nThink等重要项目\n[62]: Luong et al. (2015), “Effective\nApproaches to Attention-based Neural\nMachine Translation”\n标词时,都要计算源句子的所有词,如果源句子很长(如段落或文\n档) ,计算量会非常大,限制了实际应用。\n14.4.2 Luong注意力\n2015年,斯坦福大学Christopher Manning团队的Minh-Thang\nLuong8等人对注意力机制进行了体系化与实用化研究。\n他们以简单和高效为原则, 提出两种注意力类型和三种注意力打分\n方式[62]。\nFigure 14.17:全局注意力计算示意\n首先是全局注意力机制,类似于Bahdanau,在生成当前目标词时,\n考虑编码器所有的隐藏状态。 与Bahdanau不同的是,Luong直接\n把解码器当前层的隐藏状态ht与编码器所有的隐藏状态 ̄hs进行\n对比(图14.17), 去掉了复杂的“先拼接再激活”的方式。 计算路径变\n为:ht→at→ct→ ̃ht,计算过程得到极大简化。\n同时,论文提出了三种计算对齐分数的方式:\n类型 公式 说明\nDot点积 h⊤t ̄hs 无需额外参数,要求维度一致\nGeneral通用 h⊤tWa ̄hs 引入Wa解决维度不一致\nConcat拼接 Wa[ht; ̄hs] 对应Bahdanau",
+            "file_path": "第14章循环神经网络.md",
+            "chunk_id": "doc-2cf64b2b016436d05d42590b4c954459-chunk-005"
+          },
+          {
+            "reference_id": "1",
+            "content": "第15文本表示方法 · 原 PDF 第 5 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.2稠密嵌入表示 203\n理想的文本表示应当捕捉词语的上下文语义关系,而且以低维度\n(100–300维)向量表示。如何实现?\n15.2稠密嵌入表示\n15.2.1 NNLM\n2003年,Bengio等人在研究神经网络语言模型(Neural Network\nLanguage Model,NNLM)时,首次在语言建模过程中学出低维\n稠密词向量,有效应对了N-gram维度爆炸与语义无法泛化两个缺\n陷。 虽然词向量是NNLM的“副产物” , 但也常被看作是文本表示演\n进链条上的关键转折点。\nBengio的核心洞察是: 如果每个词被映射为一个低维连续向量, 并\n且语义相近的词向量相近,模型就能在连续空间中“平滑地”泛化\n——即使某个具体词序列没在训练中出现过, 只要其词向量组合与\n见过的序列接近,模型仍能给出合理概率。\nFigure 15.3:Bengio神经网络语言模型\n结构:上下文词经矩阵C查表得到词向\n量,拼接后进入tanh隐藏层与softmax\n输出层。\nNNLM是一个前馈神经网络语言模型,目标是给定前n−1个词,\n预测第n个词的概率。结构分四层:\n1.输入层与词向量查表。取上下文窗口内前n−1个词的索引,每\n个词通过一个共享的词向量矩阵C∈R|V|×d映射为d维稠密向\n量。|V|是词表大小,d是人为设定的嵌入维度(通常远小于词表\n大小) 。\n\n## 第15文本表示方法 · 原 PDF 第 6 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n204 15文本表示方法\n[11]: Mikolov et al. (2013),Efficient Es-\ntimation of Word Representations in\nVector Space\n2.拼接层。将n−1个词向量首尾拼接,形成一个(n−1)×d维\n的长向量。 这一步保留了词序信息——不同位置的词向量在拼接中\n的位置不同。\n3.隐藏层。拼接向量经过一个全连接层加非线性激活(如tanh),\n得到隐藏表示。这一层让模型能学习词与词之间的非线性组合关\n系。\n4.输出层。隐藏表示映射回词表大小的维度,经softmax得到下\n一个词在词表上的概率分布。输出层参数规模为|V|×h,是模型\n参数量的主要来源。\n训练目标是在大规模语料上最大化下一个词的对数似然。 训练完成\n后,词向量矩阵C的每一行就是一个词的稠密表示。\nNNLM证明了“用上下文预测目标词”的训练方式能让词向量捕捉\n语义的相似性,同时用连续空间缓解稀疏与泛化问题:语义相近的\n词共享向量空间中的邻近位置,即使对未见组合,使模型也能做出\n平滑预测。\n局限\nNNLM除了训练代价较高之外,有两个关键局限:\n一是NNLM的上下文窗口固定且较短,只能单方向依赖前n−1\n个词,因此无法建模长距离依赖,本质上仍是“神经网络版的 N-\ngram”。\n二是NNLM学到的词向量是静态的,每个词表示为一个固定的向\n量,不能随语境变化,无法应对多义词问题。\n15.2.2 Word2Vec\n2013年,Google研究员Mikolov等人以词向量本身为直接的学习\n目标,延续NNLM中“用上下文预测词”的思路,提出了高效、可\n扩展词向量训练框架Word2Vec [11]。\nWord2Vec简化了NNLM的复杂结构,设计了两个结构相似但目\n标相反的浅层神经网络模型:\nCBOW(连续词袋模型):用上下文预测中心词。给定窗口内前\n后各若干词,将它们映射为向量后取平均(或求和) ,输入一个线\n性分类器,输出词表上的概率分布,目标是使中心词的概率最大。\nCBOW的训练速度较快,对高频词的表示质量通常更好。\nFigure 15.4:词向量的几何直观:King\n与Queen、Man与Woman的方向十分\n接近, 说明上下文相似的词其向量也相似。\n\n## 第15文本表示方法 · 原 PDF 第 7 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.2稠密嵌入表示 205\n2:在实际计算中,这10,000个得分通常\n会经过Softmax函数,转换成概率分布。\nSkip-gram:用中心词预测上下文。将中心词的向量输入分类器,\n分别预测窗口内每个上下文词。 与CBOW相比,Skip-gram训练较\n慢, 但在小数据上表现更好, 对低频词的表示精度更高。Skip-gram\n的另一个显著特性是能捕捉词向量空间中的语义关系, 使得经典的\n类比运算成为可能:queen=king-man+women.\nFigure 15.5:Skip-gram网 络 结 构:\n10,000维独热输入经Embedding layer\n得到300维词向量,再由Output layer",
+            "file_path": "第15文本表示方法.md",
+            "chunk_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-002"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第15文本表示方法.md"
+          },
+          {
+            "reference_id": "2",
+            "file_path": "第14章循环神经网络.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "mix",
+        "keywords": {
+          "high_level": [
+            "处理",
+            "未登录词"
+          ],
+          "low_level": [
+            "Word2Vec",
+            "GloVe",
+            "FastText"
+          ]
+        },
+        "processing_info": {
+          "total_entities_found": 13,
+          "total_relations_found": 31,
+          "entities_after_truncation": 7,
+          "relations_after_truncation": 7,
+          "merged_chunks_count": 12,
+          "final_chunks_count": 3
+        }
+      }
+    }
+  },
+  {
+    "parameters": {
+      "query": "Word2Vec、GloVe 和 FastText 如何处理未登录词？",
+      "mode": "naive",
+      "top_k": 8,
+      "chunk_top_k": 8,
+      "enable_rerank": false,
+      "max_total_tokens": 6700,
+      "max_entity_tokens": 450,
+      "max_relation_tokens": 350
+    },
+    "counts": {
+      "entities": 0,
+      "relationships": 0,
+      "chunks": 3
+    },
+    "references": [
+      "第15文本表示方法.md"
+    ],
+    "seconds": 0.03,
+    "data": {
+      "status": "success",
+      "message": "Query processed successfully",
+      "data": {
+        "entities": [],
+        "relationships": [],
+        "chunks": [
+          {
+            "reference_id": "1",
+            "content": "表现更好, 对低频词的表示精度更高。Skip-gram\n的另一个显著特性是能捕捉词向量空间中的语义关系, 使得经典的\n类比运算成为可能:queen=king-man+women.\nFigure 15.5:Skip-gram网 络 结 构:\n10,000维独热输入经Embedding layer\n得到300维词向量,再由Output layer\n给出各上下文词的得分。\n图15.5展示了Skip-gram如何将离散的词(One-hot)转化为包含\n语义的稠密向量(Embedding) ,并通过神经网络学习“词与词之间\n共现关系”的过程。\n首先输入中心词的One-Hot编码(最左侧红框),其维度为词表\n(Vocabulary)的大小,此处为10,000。\n隐藏层:Embedding层(绿色框)结构: 全连接层 (Fully connected)。\n进一步通过全连接层将这个10,000维的稀疏向量压缩为300维的\n稠密向量。\n这个低维向量就是词嵌入(Word Embedding)表示,包含了这个\n词的语义信息。\n输出层同样采用全连接层(蓝色框),将得到的300维词向量重新\n映射回10,000维的词表空间。\n模型输出的这10,000个数值(最右侧)代表了词表中每个词作为\n“上下文词”的得分(Scores)。2模型希望真实出现在目标词周围的\n上下文词, 其对应的概率 (或得分) 越高越好 (比如图中的0.71可\n能对应真实的上下文词) ,而其他不相关的词得分越低越好。\n两种架构在训练完成后,输出层(分类器)的参数通常被丢弃,只\n保留输入层的词向量矩阵作为最终的词表示。\nWord2Vec通过神经网络学习得到单词的低维稠密向量表示,使上\n下文相近的词在向量空间中彼此靠近, 从而成功捕捉了词的语义信\n息。但Word2Vec仍然面临三大挑战:\n\n## 第15文本表示方法 · 原 PDF 第 8 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n206 15文本表示方法\n▶上下文窗口问题:使用固定大小的上下文窗口,难以捕捉全\n局长距离依赖。\n▶未登录词问题:词表中没有出现过的词,不能生成词的向量。\n▶多义词问题:每个词对应一个向量,无法区分多义词的不同\n含义。\n15.2.3 GloVe\n2014年, 斯坦福大学Pennington等人于提出GloVe(Global Vectors\nfor Word Representation)。\n与Word2Vec不同,GloVe的出发点是全局词-词共现矩阵。它扫\n描整个语料集合,统计每一对词在指定窗口内共同出现的频次,然\n后直接以这个计数为目标来学习向量。\nWord2Vec每次只看一个局部窗口,通过大量局部预测的累积来\n间接捕捉全局规律。而GloVe则一次性利用整个语料的全局共现\n统计,直接在共现矩阵上优化。最终产出也是低维稠密、语义相\n近则距离相近的静态向量,在词类比、命名实体识别等任务上与\nWord2Vec表现相当。\nGloVe结合了全局矩阵分解和局部上下文窗口两类方法的优势, 但\n未登录词问题和多义词问题仍未解决。\n15.2.4 FastText\n2016年,Facebook AI Research研究员Mikolov等人提出FastText,\n通过子词(字符n-gram)拆分和重组,为解决未登录词问题提供\n了一个解决方案。\nWord2Vec将每个词视为不可分割的原子单位,FastText改变了这\n一假设:一个词的向量不再是一个独立的参数,而是由该词内部所\n有字符n-gram的向量求和得到。\n以英文单词“where”为例 (假设n=3),FastText会提取<wh、whe、\nher、ere、re>等字符片段(<和>用于标记词首词尾) ,再加上\n整个词<where>本身作为一个特殊n-gram,最终“where”的向量\n就是所有这些片段向量的叠加。\n当模型遇到一个训练时从未见过的词(如拼写变体“ goood”或新\n出现的专有名词),Word2Vec无法给出任何有意义的向量,而\nFastText可以通过该词包含的已知子词 (例如“goo”和“od” ) 向量组\n合出一个合理的表示。\n至此,只剩下多义词问题仍未解决。\n\n## 第15文本表示方法 · 原 PDF 第 9 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.3动态嵌入表示 207\n15.3动态嵌入表示\n同一个词在不同语境下应该有不同的向量表示,例如:\n▶I need to visit thebankto deposit my paycheck.\n▶The riverbankwas lined with willow trees.\n“bank”在以上两句中分别表示“银行”与“河岸” , 但无论是Word2Vec、\nGloVe还是FastText,每个词都只有一个固定的向量。 “bank”出现\n在“河岸”和“银行”两种语境中时,向量表示完全相同。\n15.3.1 ELMo\n为解决困扰文本表示多年的多义词问题,Peters等人在2018年提\n出了ELMo(Embeddings from Language Models) , 首次系统性地\n将词表示从“静态查表”转变为“基于整句上下文的动态编码” 。\nELMo的突破点在",
+            "file_path": "第15文本表示方法.md",
+            "chunk_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-003"
+          },
+          {
+            "reference_id": "1",
+            "content": "第15文本表示方法 · 原 PDF 第 5 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.2稠密嵌入表示 203\n理想的文本表示应当捕捉词语的上下文语义关系,而且以低维度\n(100–300维)向量表示。如何实现?\n15.2稠密嵌入表示\n15.2.1 NNLM\n2003年,Bengio等人在研究神经网络语言模型(Neural Network\nLanguage Model,NNLM)时,首次在语言建模过程中学出低维\n稠密词向量,有效应对了N-gram维度爆炸与语义无法泛化两个缺\n陷。 虽然词向量是NNLM的“副产物” , 但也常被看作是文本表示演\n进链条上的关键转折点。\nBengio的核心洞察是: 如果每个词被映射为一个低维连续向量, 并\n且语义相近的词向量相近,模型就能在连续空间中“平滑地”泛化\n——即使某个具体词序列没在训练中出现过, 只要其词向量组合与\n见过的序列接近,模型仍能给出合理概率。\nFigure 15.3:Bengio神经网络语言模型\n结构:上下文词经矩阵C查表得到词向\n量,拼接后进入tanh隐藏层与softmax\n输出层。\nNNLM是一个前馈神经网络语言模型,目标是给定前n−1个词,\n预测第n个词的概率。结构分四层:\n1.输入层与词向量查表。取上下文窗口内前n−1个词的索引,每\n个词通过一个共享的词向量矩阵C∈R|V|×d映射为d维稠密向\n量。|V|是词表大小,d是人为设定的嵌入维度(通常远小于词表\n大小) 。\n\n## 第15文本表示方法 · 原 PDF 第 6 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n204 15文本表示方法\n[11]: Mikolov et al. (2013),Efficient Es-\ntimation of Word Representations in\nVector Space\n2.拼接层。将n−1个词向量首尾拼接,形成一个(n−1)×d维\n的长向量。 这一步保留了词序信息——不同位置的词向量在拼接中\n的位置不同。\n3.隐藏层。拼接向量经过一个全连接层加非线性激活(如tanh),\n得到隐藏表示。这一层让模型能学习词与词之间的非线性组合关\n系。\n4.输出层。隐藏表示映射回词表大小的维度,经softmax得到下\n一个词在词表上的概率分布。输出层参数规模为|V|×h,是模型\n参数量的主要来源。\n训练目标是在大规模语料上最大化下一个词的对数似然。 训练完成\n后,词向量矩阵C的每一行就是一个词的稠密表示。\nNNLM证明了“用上下文预测目标词”的训练方式能让词向量捕捉\n语义的相似性,同时用连续空间缓解稀疏与泛化问题:语义相近的\n词共享向量空间中的邻近位置,即使对未见组合,使模型也能做出\n平滑预测。\n局限\nNNLM除了训练代价较高之外,有两个关键局限:\n一是NNLM的上下文窗口固定且较短,只能单方向依赖前n−1\n个词,因此无法建模长距离依赖,本质上仍是“神经网络版的 N-\ngram”。\n二是NNLM学到的词向量是静态的,每个词表示为一个固定的向\n量,不能随语境变化,无法应对多义词问题。\n15.2.2 Word2Vec\n2013年,Google研究员Mikolov等人以词向量本身为直接的学习\n目标,延续NNLM中“用上下文预测词”的思路,提出了高效、可\n扩展词向量训练框架Word2Vec [11]。\nWord2Vec简化了NNLM的复杂结构,设计了两个结构相似但目\n标相反的浅层神经网络模型:\nCBOW(连续词袋模型):用上下文预测中心词。给定窗口内前\n后各若干词,将它们映射为向量后取平均(或求和) ,输入一个线\n性分类器,输出词表上的概率分布,目标是使中心词的概率最大。\nCBOW的训练速度较快,对高频词的表示质量通常更好。\nFigure 15.4:词向量的几何直观:King\n与Queen、Man与Woman的方向十分\n接近, 说明上下文相似的词其向量也相似。\n\n## 第15文本表示方法 · 原 PDF 第 7 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.2稠密嵌入表示 205\n2:在实际计算中,这10,000个得分通常\n会经过Softmax函数,转换成概率分布。\nSkip-gram:用中心词预测上下文。将中心词的向量输入分类器,\n分别预测窗口内每个上下文词。 与CBOW相比,Skip-gram训练较\n慢, 但在小数据上表现更好, 对低频词的表示精度更高。Skip-gram\n的另一个显著特性是能捕捉词向量空间中的语义关系, 使得经典的\n类比运算成为可能:queen=king-man+women.\nFigure 15.5:Skip-gram网 络 结 构:\n10,000维独热输入经Embedding layer\n得到300维词向量,再由Output layer",
+            "file_path": "第15文本表示方法.md",
+            "chunk_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-002"
+          },
+          {
+            "reference_id": "1",
+            "content": "出现\n次数,不考虑语序。\n给定词汇表:[“I”,“like”,“NLP”,“and”,“AI”,“are”,“interesting”]\n以及两个语句:\n\n## 第15文本表示方法 · 原 PDF 第 3 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.1离散稀疏表示 201\n1: BM25名称中的25是指该算法经过\n25次迭代改进后得到.\n▶文档1:“I like NLP and AI”\n▶文档2:“AI and NLP are interesting”\n对应的词袋表示为:\n▶文档1向量:[1,1,1,1,1,0,0]\n▶文档2向量:[0,0,1,1,1,1,1]\nFigure 15.2:词袋模型示意:一段影评\n文本被“装进袋子” ,忽略词序与语法,只\n保留每个词的出现次数,右侧给出对应的\n词频统计向量。\n15.1.3 TF-IDF\n词频-逆文档频率模型(Term Frequency-Inverse Document Fre-\nquency,TF-IDF)(1971 Gerard Salton,1972 Karen Jones)在\nBoW词频计数基础上,引入权重机制,衡量词的重要性。由两部\n分组成:\n▶词频(TF) :某词在文档中出现的次数\n▶逆文档频率(IDF) :某词在整个语料库中的稀有程度。\nTF-IDF的主要思想是:如果某个词或短语在一篇文章中出现的频\n率TF高,并且在其他文章中很少出现,则认为此词或者短语具有\n很好的类别区分能力,适合用来分类。\n一个广泛使用的TF-IDF改进算法是BM25(Best Match 25,1970~\n80)1:解决了TF-IDF中高词频带来的问题,并考虑了文档长度\n的影响,是信息检索的Baseline算法,现在用于RAG。\nTF-IDF的局限同BoW一样,忽略了词语顺序和上下文关系。\n15.1.4 N-gram\nN-gram是文本表示与统计语言模型中的基础方法之一。它的核心\n思想极简:用连续出现的n个词(或字符) 构成的序列作为基本单\n元,来近似地捕捉局部词序信息。\n\n## 第15文本表示方法 · 原 PDF 第 4 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n202 15文本表示方法\n按n的取值不同,常见形式包括:\n▶Unigram(一元) :即单个词,完全忽略词序,等价于词袋法。\n▶Bigram(二元) :相邻两个词,能保留一步局部搭配信息,如\n“machine learning”、 “artificial intelligence”等。\n▶Trigram(三元)及以上:捕捉更长的局部模式,但组合数随\nn急剧膨胀。\n当N-gram用于“表示”而非“预测”时, 典型做法是将每个n-gram视\n为一个特征项,构造类似于词袋的向量:统计每个n-gram在文档\n中出现的频次, 或计算其TF-IDF权重。 向量维度等于候选n-gram\n的总数(由训练语料中实际出现的n-gram决定,或通过词表组合\n理论上限) 。\n这样得到的表示仍然是高维、稀疏、离散的,但相比纯词袋,它额\n外编码了“某些词以特定顺序相邻出现”这一信息。\n优势\n局部词序的捕捉。这是N-gram相对于One-hot/词袋最根本的改\n进。词袋把“狗咬人”和“人咬狗”视为相同, 而bigram特征“狗咬”与\n“人咬”则能区分二者。在文本分类、语言识别、拼写纠错等任务中,\n这种局部搭配信息往往足够有效。\n简单、无需训练、可解释。N-gram的构造只需计数和归一化,不\n涉及梯度下降或参数学习。每个特征的含义一目了然,在小数据场\n景或作为基线模型时非常实用。\n局限\nN-gram的首要问题是维度爆炸与数据稀疏。n增大时,可能的n-\ngram组合数呈指数增长。以20,000词表为例,可能的bigram有\n约4亿种,trigram有约8万亿种。\n其次是无法泛化到语义相似性。N-gram以离散符号为统计单位。 “汽\n车”和“轿车”语义相近, 但作为不同的unigram或bigram成分, 在\nN-gram表示中完全正交、互不共享信息。即使两个词在相同上下\n文中可以互换,N-gram也无法利用这种相似性来缓解稀疏问题。\n这正是后续NNLM和Word2Vec用稠密词向量要解决的核心问\n题。\n综上所述,One-hot、BoW、TF-IDF、N-gram的共同点是”词袋假\n设”下的离散、稀疏、高维、基于统计计数的表示,都有“简单、可\n解释、区分性强”的实用优势,但也都有”忽略词序、无语义关系”\n的先天缺陷。\n\n## 第15文本表示方法 · 原 PDF 第 5 页\n\n中国科学院大学\n《人工智能原理\n-模型与算法》讲义\n, 2026\n年秋季\nmiaoqh@ucas.ac.cn\n15.2稠密嵌入表示 203\n理想的文本表示应当捕捉词语的上下文语义关系,而且以低维度\n(100–300维)向量表示。如何",
+            "file_path": "第15文本表示方法.md",
+            "chunk_id": "doc-597f3305823ade12139ecde6f17a1ca4-chunk-001"
+          }
+        ],
+        "references": [
+          {
+            "reference_id": "1",
+            "file_path": "第15文本表示方法.md"
+          }
+        ]
+      },
+      "metadata": {
+        "query_mode": "naive",
+        "keywords": {
+          "high_level": [],
+          "low_level": []
+        },
+        "processing_info": {
+          "total_chunks_found": 8,
+          "final_chunks_count": 3
+        }
+      }
+    }
+  }
+]
