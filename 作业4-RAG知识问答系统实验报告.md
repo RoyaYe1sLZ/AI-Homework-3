@@ -1,6 +1,6 @@
 # 作业 4｜RAG 知识问答系统实验报告
 
-[GitHub 项目仓库 · AI-Homework-3](https://github.com/RoyaYe1sLZ/AI-Homework-3)
+<https://github.com/RoyaYe1sLZ/AI-Homework-3>
 
 ## 第一层　Dify 接入云端 DeepSeek
 
